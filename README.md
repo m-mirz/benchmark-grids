@@ -5,8 +5,8 @@ copy rather than fetched from a live URL at benchmark time. See
 [PROVENANCE.md](./PROVENANCE.md) for where each grid actually comes from and
 its licensing.
 
-- `matpower/` — 27 MATPOWER-format `.m` case files: 12 meshed transmission
-  cases (14 to 9,241 buses), used by
+- `matpower/` — 30 MATPOWER-format `.m` case files: 15 meshed transmission
+  cases (14 to 70,000 buses), used by
   [gridoxide](https://github.com/m-mirz/gridoxide)'s
   `scripts/bench/run_case_suite.py`, and 15 radial distribution feeders (4 to
   141 buses), used by [grid-bench](https://github.com/m-mirz/grid-bench).
@@ -21,6 +21,8 @@ its licensing.
   30,000 buses; typical, congested and small angle-difference variants),
   with the release's reference objectives (`BASELINE.md`), used by
   grid-bench's OPF benchmark and gridoxide's OPF tests.
+- `pglib-dispatched/` — 5 of the `pglib/` cases (10,000 to 30,000 buses) at an
+  AC-OPF optimum, for power flow; written by `scripts/pglib_dispatch.py`.
 - `powsybl-open-rao/` — [OpenRAO](https://github.com/powsybl/powsybl-open-rao)'s
   Cucumber suite with every network, CRAC and parameter file it names, plus
   UCTE, IIDM and CRAC files from its unit tests (MPL-2.0), used by
@@ -29,4 +31,5 @@ its licensing.
   (IEEE 14 and Kundur Example 13.2) with Dynawo's own reference curves for
   the second (MPL-2.0), used by gridoxide's Dynawo reader and RMS dynamics
   tests.
-- `scripts/` — the generator, the exporter and its check, the code evaluator.
+- `scripts/` — the generator, the exporter and its check, the code evaluator,
+  the PGLib dispatcher.

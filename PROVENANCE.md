@@ -7,10 +7,11 @@ benchmark time.
 
 ## `matpower/`
 
-Twenty-seven MATPOWER-format `.m` case files: twelve meshed transmission
-cases (14 to 9,241 buses), used by gridoxide's `scripts/bench/run_case_suite.py`
-(see that project's `scripts/bench/README.md` for the full benchmark
-methodology and results), and fifteen radial distribution feeders (4 to 141
+Thirty MATPOWER-format `.m` case files: fifteen meshed transmission
+cases (14 to 70,000 buses), twelve of them used by gridoxide's
+`scripts/bench/run_case_suite.py` (see that project's `scripts/bench/README.md`
+for the full benchmark methodology and results) and the three largest by
+grid-bench's GPU benchmarks, and fifteen radial distribution feeders (4 to 141
 buses) that MATPOWER bundles from the distribution-grid literature, used by
 grid-bench.
 
@@ -34,6 +35,22 @@ grid-bench.
 | `case6495rte` | `case6495rte.m` | 6,495 |
 | `case6515rte` | `case6515rte.m` | 6,515 |
 | `case9241pegase` | `case9241pegase.m` | 9,241 |
+| `case13659pegase` | `case13659pegase.m` | 13,659 |
+| `case_ACTIVSg25k` | `case_ACTIVSg25k.m` | 25,000 |
+| `case_ACTIVSg70k` | `case_ACTIVSg70k.m` | 70,000 |
+
+The last three were added later from the same upstream commit (SHA-256:
+`6b4f7fec7a509db8291b0e3b2acefa0b164fdfc595085af9eda9634be65271dd`,
+`0b7c131ff6434491f5c0f76dedf67bff155d9cbb91ce67aef5ce275fd8bf3004`,
+`5df8c785c75f174555d307e05ae279c51f888ebbd85c469dab3265baf3e96293`):
+PEGASE's European grid with step-up transformers (Josz, Fliscounakis,
+Maeght, Panciatici), and Texas A&M's synthetic grids of the US Northeast
+(25k) and Eastern interconnection (70k) (Birchfield et al.), the files'
+headers citing each. Plain data; the ACTIVSg files also carry `gentype`,
+`genfuel` and `bus_name` cell arrays. A plain Newton-Raphson from flat start
+solves ACTIVSg25k; case13659pegase and ACTIVSg70k diverge from it (their
+angles span 132 and 213 degrees) and solve in 6 iterations from their own
+VM/VA.
 
 Distribution cases, same upstream commit and path, filename = case name.
 All radial as operated; the three with more branches than `buses - 1` carry
@@ -206,6 +223,47 @@ source and copyright holders, which that license requires to be kept.
 Download a newer release archive from the URL pattern above, copy the same
 files from it, and update the release, commit, archive hash and the table's
 reference objectives (from that release's `BASELINE.md`).
+
+## `pglib-dispatched/`
+
+Derived, not downloaded: five of the `pglib/` cases with an operating
+point, for power flow. A PGLib case is an OPF problem, not an operating
+point: its generators' PG is no dispatch (generation misses load by 20 to
+47 GW on these five, all of which a power flow would put on the slack) and
+every VG is 1.0. `scripts/pglib_dispatch.py` writes a copy of the case with
+PG, QG and VG of every online generator and VM, VA of every bus taken from a
+solution of the case's own AC-OPF, and changes nothing else (topology,
+loads, shunts, limits and costs are byte-identical; each file's header says
+so and names the solver). A power flow on the copy has the OPF's voltages
+as its solution.
+
+The OPF solutions are grid-bench's (commit `e88b746`, its solution dumps),
+each graded feasible by its OPF oracle:
+
+| File | Buses | Dispatch from | Objective vs PGLib's reference |
+|---|---|---|---|
+| `pglib_opf_case10000_goc.m` | 10,000 | PowerModels.jl 0.21.6, Ipopt 3.14.19 (MUMPS) | +2.3e-5 |
+| `pglib_opf_case10480_goc.m` | 10,480 | PowerModels.jl 0.21.6, Ipopt 3.14.19 (MUMPS) | +2.1e-5 |
+| `pglib_opf_case19402_goc.m` | 19,402 | PowerModels.jl 0.21.6, Ipopt 3.14.19 (MUMPS) | +7.8e-6 |
+| `pglib_opf_case24464_goc.m` | 24,464 | ExaModelsPower.jl 0.3.1, MadNLP 0.9.2 (MUMPS, CPU) | +1.2e-5 |
+| `pglib_opf_case30000_goc.m` | 30,000 | PowerModels.jl 0.21.6, Ipopt 3.14.19 (MUMPS) | +2.8e-5 |
+
+PowerModels is PGLib's own reference tool; on case24464_goc it stops at
+its 200-iteration limit, so that case takes ExaModelsPower's solution. On
+the other four the two solvers reach the same optimum (dispatch within
+0.04 MW, voltages within 1e-4 p.u.). The reference objectives are rounded
+to five digits, so these gaps are within their rounding.
+
+Checked with a plain Newton-Raphson from flat start (no reactive limits,
+single slack): case10480_goc and case19402_goc reach the OPF's voltages to
+within 1e-11 p.u.; case10000_goc, case24464_goc and case30000_goc diverge from
+flat start, and solve from the OPF's voltages. case13659_pegase is not
+included: from flat start it reaches another root (angles spanning 260
+against the OPF's 97 degrees), and MATPOWER's own `case13659pegase` is in
+`matpower/`.
+
+Licensing as `pglib/` (CC BY 4.0, headers kept). To regenerate, run the
+script on the `pglib/` file with a solution dump, as its docstring shows.
 
 ## `powsybl-open-rao/`
 
