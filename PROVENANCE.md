@@ -287,3 +287,32 @@ file's own header states.
 Copy the same paths from a newer commit and update the commit and date above.
 Check `ieee14/` against its consumers first: upstream renames variables in
 these files.
+
+## `cgmes-dynamics/`
+
+Two small grids written as CGMES 3.0 EQ, SSH, TP and DY files, for reading
+machines' dynamic data from CGMES. Not copies: `scripts/generate_cgmes_dynamics.py`
+holds the data, taken from the sources below, and writes the files, the same
+bytes each time.
+
+| Path | Grid | Data from |
+|---|---|---|
+| `kundur13/` | Kundur's *Power System Stability and Control* Example 13.2: one machine without regulators, a transformer and two lines to an infinite bus, at 50 Hz | Dynawo, `examples/DynaSwing/Kundur_Example13/` (SetPoint), at the commit given for [`dynawo/`](#dynawo) |
+| `two_area/` | Kundur's two-area system: 11 buses and four classical machines without regulators, at 60 Hz | [VeraGrid](https://github.com/SanPen/VeraGrid), `benchmarks/dynamics_andes/kundur_ieee_no_shunt.json` (an ANDES case), at commit `e16fa2b0b05a879a062b876b7d02c6d64799d8b6` (2026-11-16) |
+
+The curves to check `kundur13/` against are Dynawo's, in
+`dynawo/kundur13/reference_setpoint.csv`. `two_area/two_area_andes.csv` has
+ANDES 2.0.0's for `two_area/`, every 50 ms: a bolted fault at bus 8 at 1.0 s,
+cleared at 1.1 s by tripping `Line_8`, one of the two lines to bus 9, with
+constant-impedance loads. `scripts/two_area_andes.py` wrote it, from VeraGrid's
+file and with a step of 0.5 ms.
+
+### Licensing
+
+Mozilla Public License 2.0 (`cgmes-dynamics/LICENSE`): the files derive from
+Dynawo's (Copyright (c) RTE and others) and VeraGrid's, both under it.
+
+### Updating
+
+Change the data in `scripts/generate_cgmes_dynamics.py` and run it. cimlens
+keeps a copy of both grids for its tests.
