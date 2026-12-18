@@ -252,10 +252,10 @@ archive hash above. Regenerate `converted/` if the UCTE sources changed.
 
 ## `dynawo/`
 
-Two example cases from Dynawo, RTE's open-source time-domain simulator, used
+Four example cases from Dynawo, RTE's open-source time-domain simulator, used
 by gridoxide's Dynawo `.dyd`/`.par` reader and its RMS dynamics reference
 tests. Copied unmodified (byte-identical to the commit below); only
-`reference_setpoint.csv` is renamed.
+the reference curves are renamed.
 
 - **Upstream**: https://github.com/dynawo/dynawo
 - **Commit**: `6c7e694ab654296b539ebce5a5f9871c8b3a1852` on `master`
@@ -264,12 +264,17 @@ tests. Copied unmodified (byte-identical to the commit below); only
   eight files match. The very next commit that touches them (`11ddacc`,
   2026-10-16) renames the `.crv` bus voltage variables and rewrites the
   `.dyd` `OMEGA_REF` connections of `ieee14/`.
+- **Commit of `wscc9_fault/` and `ieee14_fault/`**:
+  `ee3e8412b7461501acd8d2d937f81eedb29e917b`.
 
 | Path | Upstream path | What it is |
 |---|---|---|
 | `ieee14/IEEE14.{dyd,par,crv,iidm}` | `examples/DynaWaltz/IEEE14/IEEE14_GeneratorDisconnections/` | The IEEE 14-bus case: its IIDM network, model architecture, parameters and recorded curves. Five machines, three `GeneratorSynchronousFourWindings` and two `GeneratorSynchronousThreeWindings`. |
 | `kundur13/KundurExample13_SetPoint.dyd`, `KundurExample13.{par,crv}` | `examples/DynaSwing/Kundur_Example13/` | Kundur's *Power System Stability and Control* Example 13.2: one machine with no regulators against an infinite bus over two parallel lines, a bolted fault and a line trip. |
 | `kundur13/reference_setpoint.csv` | `examples/DynaSwing/Kundur_Example13/reference/outputs_SetPoint/curves/curves.csv` | Dynawo's own solver's trajectories for that case, as committed upstream. |
+| `wscc9_fault/WSCC9.{dyd,par,crv,iidm}` | `examples/DynaSwing/WSCC9/WSCC9_Fault/` | WSCC's nine buses and three machines, with saturation, step-up transformers inside the generators and loads that follow the voltage by an exponent. A fault at bus 2 from 1.0 to 1.1 s, with a reactance of 1e-4 pu. |
+| `ieee14_fault/IEEE14.{dyd,par,crv,iidm}` | `examples/DynaSwing/IEEE14/IEEE14_Fault/` | The IEEE 14-bus case with the same parts in its five machines and its loads, and the same fault at bus 2. Not the case in `ieee14/`, whose loads are behind tap changers. |
+| `wscc9_fault/reference.csv`, `ieee14_fault/reference.csv` | `reference/outputs/curves/curves.csv` of each | Dynawo's own solver's trajectories, as committed upstream. |
 
 The IEEE 14 case's own timeline records `PMIN : activation` on two
 generators: its governors hit their minimum-power limits. A consumer that
