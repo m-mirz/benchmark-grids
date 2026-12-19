@@ -252,7 +252,7 @@ archive hash above. Regenerate `converted/` if the UCTE sources changed.
 
 ## `dynawo/`
 
-Nine cases from Dynawo, RTE's open-source time-domain simulator, each
+Cases from Dynawo, RTE's open-source time-domain simulator, each
 with the curves its own solver recorded, used by gridoxide's Dynawo
 `.dyd`/`.par` reader and its RMS dynamics reference tests. Copied unmodified
 (byte-identical to the commits below); only the reference curves are renamed.
@@ -269,11 +269,18 @@ with the curves its own solver recorded, used by gridoxide's Dynawo
 | `kundur13/reference_setpoint.csv` | `examples/DynaSwing/Kundur_Example13/reference/outputs_SetPoint/curves/curves.csv` | Dynawo's own solver's trajectories for that case, as committed upstream. |
 | `wscc9_fault/WSCC9.{dyd,par,crv,iidm}` | `examples/DynaSwing/WSCC9/WSCC9_Fault/` | WSCC's nine buses and three machines, with saturation, step-up transformers inside the generators and loads that follow the voltage by an exponent. A fault at bus 2 from 1.0 to 1.1 s, with a reactance of 1e-4 pu. |
 | `ieee14_fault/IEEE14.{dyd,par,crv,iidm}` | `examples/DynaSwing/IEEE14/IEEE14_Fault/` | The IEEE 14-bus case with the same parts in its five machines and its loads, and the same fault at bus 2. |
-| `ieee57_fault/IEEE57.{dyd,par,crv,iidm}` | `examples/DynaSwing/IEEE57/IEEE57_Fault/` | The IEEE 57-bus case, seven machines with the same parts. A fault at bus 12 from 1.0 to 1.1 s, with a resistance and a reactance of 1e-4 pu each. |
+| `ieee57/IEEE57.{dyd,par,iidm}` | `nrt/data/IEEE57/IEEE57_BasicTestCases/IEEE57_2_DisconnectGroup/` | The IEEE 57-bus case, seven machines with the same parts, from Dynawo's regression tests. Its loads have no model, and follow the voltage by the exponents in the network's parameters. Four events have curves for it, below. |
+| `ieee57/reference_fault.csv` | `examples/DynaSwing/IEEE57/IEEE57_Fault/reference/outputs/curves/curves.csv` | A fault at bus 12 from 1.0 to 1.1 s, with a resistance and a reactance of 1e-4 pu each. |
+| `ieee57/reference_machine_trip.csv` | `nrt/data/IEEE57/IEEE57_BasicTestCases/IEEE57_2_DisconnectGroup/reference/outputs/curves/curves.csv` | The machine at bus 12 disconnected at 1.0 s. |
+| `ieee57/reference_line_trip.csv` | `nrt/data/IEEE57/IEEE57_BasicTestCases/IEEE57_3_DisconnectLine/reference/outputs/curves/curves.csv` | The line from bus 6 to bus 8 opened at bus 6 at 1.0 s, and left energised from bus 8. |
+| `ieee57/reference_load_step.csv` | `nrt/data/IEEE57/IEEE57_BasicTestCases/IEEE57_1_StepLoad/reference/outputs/curves/curves.csv` | The load at bus 9 doubled at 1.0 s, from 121 MW and 26 Mvar. |
 | `ieee30_fault/IEEE30.{dyd,par,crv,iidm}` | `nrt/data/IEEE30/IEEE30_BasicTestCases/IEEE30_NodeFault/` | The IEEE 30-bus case, six machines, from Dynawo's regression tests. The same fault at bus 2. |
-| `ieee57_machine_trip/`, `ieee57_line_trip/`, `ieee57_load_step/` | `nrt/data/IEEE57/IEEE57_BasicTestCases/` `IEEE57_2_DisconnectGroup/`, `IEEE57_3_DisconnectLine/`, `IEEE57_1_StepLoad/` | The IEEE 57-bus case at 1.0 s: the machine at bus 12 disconnected, the line from bus 6 to bus 8 opened at bus 6, the load at bus 9 doubled. `event.par` states which. In the first two the loads have no model, and follow the voltage by the exponents in the network's parameters. |
 | `ieee118_fault/IEEE118.{dyd,par,crv,iidm}` | `nrt/data/IEEE118/IEEE118_BasicTestCases/IEEE118_NodeFault/` | The IEEE 118-bus case, 54 machines, from Dynawo's regression tests. The same fault at bus 19. |
-| `reference.csv` of all but `kundur13/` | `reference/outputs/curves/curves.csv` of each | Dynawo's own solver's trajectories, as committed upstream. |
+| `reference.csv` of the other cases | `reference/outputs/curves/curves.csv` of each | Dynawo's own solver's trajectories, as committed upstream. |
+
+The four IEEE 57 cases upstream have the same network and the same parameters of
+machines and loads, so their inputs are here once. The `.dyd` states the machine
+trip; the other events are in the table.
 
 ### Licensing
 
