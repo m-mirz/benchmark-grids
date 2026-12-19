@@ -25,9 +25,9 @@ its licensing.
   Cucumber suite with every network, CRAC and parameter file it names, plus
   UCTE, IIDM and CRAC files from its unit tests (MPL-2.0), used by
   gridoxide's importer and remedial action optimization tests.
-- `dynawo/` — four [Dynawo](https://github.com/dynawo/dynawo) example cases
-  (IEEE 14 twice, Kundur Example 13.2 and WSCC 9) with Dynawo's own reference
-  curves for all but the first (MPL-2.0), used by gridoxide's Dynawo reader and RMS dynamics
+- `dynawo/` — nine [Dynawo](https://github.com/dynawo/dynawo) cases
+  (Kundur Example 13.2, WSCC 9, IEEE 14, 30, 57 and 118) with Dynawo's own reference
+  curves (MPL-2.0), used by gridoxide's Dynawo reader and RMS dynamics
   tests.
 - `cgmes-dynamics/` — two small grids as CGMES with a DY profile, the machines'
   dynamic data: Kundur's Example 13.2 and his two-area system, the second with
