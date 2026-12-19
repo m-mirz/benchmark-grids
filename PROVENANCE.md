@@ -250,6 +250,62 @@ Download the archive for a newer commit, replace `features/`, `files/` and the
 `modules/` files at their upstream paths, and update the commit, date and
 archive hash above. Regenerate `converted/` if the UCTE sources changed.
 
+## `powsybl-psse/`
+
+PSS/E `.raw` files from powsybl-core's test resources, for cimoxide's PSS/E
+importer. Copied unmodified (byte-identical to the commit below), under their
+upstream names.
+
+- **Upstream**: https://github.com/powsybl/powsybl-core
+- **Commit**: `c2a3c5e0ca8624cef9b7bd8bd0bfdf0356411397` on `main`
+  (2026-12-10). Not a release.
+
+| Path | Upstream path |
+|---|---|
+| `*.raw`, `*.rawx`, `*.xiidm` | `psse/psse-converter/src/test/resources/`, `psse/psse-model/src/test/resources/` or `psse/psse-model-test/src/main/resources/` |
+| `illinois/` | `psse/psse-model-test/src/main/resources/illinois/`, three of its files and the `README.md` of `synthetic/` |
+
+An `.xiidm` is the network powsybl's importer makes of the `.raw` of the same
+name, as powsybl's own tests expect it.
+
+The files under `illinois/` come from the Illinois Center for a Smarter
+Electric Grid's public power flow cases
+(https://icseg.iti.illinois.edu/power-cases/), as powsybl's tests say.
+
+Most files hold a solved state. "Mismatch" is the largest power imbalance of a
+bus at the file's own voltages, active power at every bus and reactive power at
+the load buses, from a one-off script that is not kept here.
+
+| File | Version | Buses | What it is here for | Mismatch, MVA |
+|---|---|---|---|---|
+| `IEEE_30_bus.raw` | 32 | 30 | version 32 | 0.03 |
+| `illinois/literature-based/IEEE 39 bus.RAW` | 33 | 39 | machines with a step-up transformer of their own | 0.2 |
+| `illinois/literature-based/IEEE300Bus.raw` | 33 | 300 | tap control of every kind, a DC link; `case300` in `matpower/` | 18, its DC link not counted |
+| `illinois/synthetic/Illinois200.RAW` | 33 | 200 | the closest to its stored state; `case_illinois200` in `matpower/` | 0.003 |
+| `IEEE_14_bus_completed_rev35.raw` | 35 | 14 | records in nearly every section | 0.01, its DC links and FACTS not counted |
+| `IEEE_14_bus_nodeBreaker_rev35.raw` | 35 | 14 | substations with nodes and switches | 0.01 |
+| `IEEE_14_bus_rev35.rawx` | 35 | 14 | the JSON variant of the format | not checked |
+| `twoSubstations_rev35.raw` | 35 | 5 | a three-winding transformer with a solved state, substations | 0.06, the reference bus not counted |
+| `ThreeMIB_T3W_phase.raw` | 33 | 7 | a three-winding transformer with `CW` 2, `CZ` 3, `CM` 2 and phase control | not solved |
+| `SwitchedShunt.raw` | 33 | 7 | switched shunts with several steps | not solved |
+| `remoteControl.raw` | 33 | 9 | blank-separated records, remote voltage control | not checked |
+
+Upstream has many more: other IEEE cases, synthetic grids of up to 2,007
+buses, powsybl's own exports and small files for single records. An importer's
+tests can hold the last as text.
+
+### Licensing
+
+Mozilla Public License 2.0 (`powsybl-psse/LICENSE`, copied from the repository
+root's `LICENSE.txt`). The IEEE cases and those under `illinois/` are older
+public test cases and synthetic grids, which upstream redistributes without
+stating a licence of their own.
+`illinois/synthetic/README.md` names the papers to cite.
+
+### Updating
+
+Copy the same paths from a newer commit and update the commit and date above.
+
 ## `dynawo/`
 
 Cases from Dynawo, RTE's open-source time-domain simulator, each
