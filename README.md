@@ -29,8 +29,7 @@ its licensing.
   (Kundur Example 13.2, WSCC 9, IEEE 14, 30, 57 and 118) with Dynawo's own reference
   curves (MPL-2.0), used by gridoxide's Dynawo reader and RMS dynamics
   tests.
-- `cgmes-dynamics/` — two small grids as CGMES with a DY profile, the machines'
-  dynamic data: Kundur's Example 13.2 and his two-area system, the second with
-  reference curves from ANDES (MPL-2.0), used by gridoxide's CGMES dynamics
-  tests and cimlens; regenerate with `scripts/generate_cgmes_dynamics.py`.
+- `cgmes-dynamics/` — two of the Dynawo cases as CGMES with a DY profile, the
+  machines' dynamic data: Kundur's Example 13.2 and IEEE 14 (MPL-2.0), used by
+  gridoxide's CGMES dynamics tests.
 - `scripts/` — the generators, the exporter and its check, the code evaluator.

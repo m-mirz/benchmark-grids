@@ -1,0 +1,304 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:cim="http://iec.ch/TC57/CIM100#" xmlns:md="http://iec.ch/TC57/61970-552/ModelDescription/1#">
+  <md:FullModel rdf:about="urn:uuid:91da8659-7c29-5b13-a1c0-4084198596a1">
+    <md:Model.created>2026-12-18T00:00:00Z</md:Model.created>
+    <md:Model.scenarioTime>2026-12-18T00:00:00Z</md:Model.scenarioTime>
+    <md:Model.description>ieee14, a test grid for dynamics</md:Model.description>
+    <md:Model.version>1</md:Model.version>
+    <md:Model.modelingAuthoritySet>https://github.com/m-mirz/gridoxide</md:Model.modelingAuthoritySet>
+    <md:Model.profile>http://iec.ch/TC57/ns/CIM/Dynamics-EU/1.0</md:Model.profile>
+    <md:Model.DependentOn rdf:resource="urn:uuid:829fbe6e-6b2c-5009-8fda-f33fc46c664d"/>
+  </md:FullModel>
+  <cim:SynchronousMachineTimeConstantReactance rdf:ID="_fc124e9a-1b27-5293-b479-2302729ca4dd">
+    <cim:IdentifiedObject.mRID>fc124e9a-1b27-5293-b479-2302729ca4dd</cim:IdentifiedObject.mRID>
+    <cim:IdentifiedObject.name>Gen 1</cim:IdentifiedObject.name>
+    <cim:DynamicsFunctionBlock.enabled>true</cim:DynamicsFunctionBlock.enabled>
+    <cim:SynchronousMachineDynamics.SynchronousMachine rdf:resource="#_f2273867-6df8-58d6-ae08-fba249101c47"/>
+    <cim:RotatingMachineDynamics.inertia>5.4</cim:RotatingMachineDynamics.inertia>
+    <cim:RotatingMachineDynamics.damping>0</cim:RotatingMachineDynamics.damping>
+    <cim:RotatingMachineDynamics.statorResistance>0.0028</cim:RotatingMachineDynamics.statorResistance>
+    <cim:RotatingMachineDynamics.statorLeakageReactance>0.202</cim:RotatingMachineDynamics.statorLeakageReactance>
+    <cim:RotatingMachineDynamics.saturationFactor>0.215</cim:RotatingMachineDynamics.saturationFactor>
+    <cim:RotatingMachineDynamics.saturationFactor120>0.769681904074</cim:RotatingMachineDynamics.saturationFactor120>
+    <cim:SynchronousMachineDetailed.saturationFactorQAxis>0.215</cim:SynchronousMachineDetailed.saturationFactorQAxis>
+    <cim:SynchronousMachineDetailed.saturationFactor120QAxis>0.769681904074</cim:SynchronousMachineDetailed.saturationFactor120QAxis>
+    <cim:SynchronousMachineDetailed.efdBaseRatio>1</cim:SynchronousMachineDetailed.efdBaseRatio>
+    <cim:SynchronousMachineDetailed.ifdBaseType rdf:resource="http://iec.ch/TC57/CIM100#IfdBaseKind.ifag"/>
+    <cim:SynchronousMachineTimeConstantReactance.rotorType rdf:resource="http://iec.ch/TC57/CIM100#RotorKind.roundRotor"/>
+    <cim:SynchronousMachineTimeConstantReactance.modelType rdf:resource="http://iec.ch/TC57/CIM100#SynchronousMachineModelKind.subtransient"/>
+    <cim:SynchronousMachineTimeConstantReactance.ks>0</cim:SynchronousMachineTimeConstantReactance.ks>
+    <cim:SynchronousMachineTimeConstantReactance.tc>0</cim:SynchronousMachineTimeConstantReactance.tc>
+    <cim:SynchronousMachineTimeConstantReactance.xDirectSync>2.22</cim:SynchronousMachineTimeConstantReactance.xDirectSync>
+    <cim:SynchronousMachineTimeConstantReactance.xDirectTrans>0.384</cim:SynchronousMachineTimeConstantReactance.xDirectTrans>
+    <cim:SynchronousMachineTimeConstantReactance.xDirectSubtrans>0.264</cim:SynchronousMachineTimeConstantReactance.xDirectSubtrans>
+    <cim:SynchronousMachineTimeConstantReactance.xQuadSync>2.22</cim:SynchronousMachineTimeConstantReactance.xQuadSync>
+    <cim:SynchronousMachineTimeConstantReactance.xQuadSubtrans>0.262</cim:SynchronousMachineTimeConstantReactance.xQuadSubtrans>
+    <cim:SynchronousMachineTimeConstantReactance.tpdo>8.094</cim:SynchronousMachineTimeConstantReactance.tpdo>
+    <cim:SynchronousMachineTimeConstantReactance.tppdo>0.08</cim:SynchronousMachineTimeConstantReactance.tppdo>
+    <cim:SynchronousMachineTimeConstantReactance.tppqo>0.084</cim:SynchronousMachineTimeConstantReactance.tppqo>
+    <cim:SynchronousMachineTimeConstantReactance.xQuadTrans>0.393</cim:SynchronousMachineTimeConstantReactance.xQuadTrans>
+    <cim:SynchronousMachineTimeConstantReactance.tpqo>1.572</cim:SynchronousMachineTimeConstantReactance.tpqo>
+  </cim:SynchronousMachineTimeConstantReactance>
+  <cim:ExcSEXS rdf:ID="_b0d78858-55ac-5c4d-b94c-897bd257243a">
+    <cim:IdentifiedObject.mRID>b0d78858-55ac-5c4d-b94c-897bd257243a</cim:IdentifiedObject.mRID>
+    <cim:IdentifiedObject.name>Gen 1 exciter</cim:IdentifiedObject.name>
+    <cim:DynamicsFunctionBlock.enabled>true</cim:DynamicsFunctionBlock.enabled>
+    <cim:ExcitationSystemDynamics.SynchronousMachineDynamics rdf:resource="#_fc124e9a-1b27-5293-b479-2302729ca4dd"/>
+    <cim:ExcSEXS.k>20</cim:ExcSEXS.k>
+    <cim:ExcSEXS.tatb>1</cim:ExcSEXS.tatb>
+    <cim:ExcSEXS.tb>1</cim:ExcSEXS.tb>
+    <cim:ExcSEXS.te>0.001</cim:ExcSEXS.te>
+    <cim:ExcSEXS.kc>0.08</cim:ExcSEXS.kc>
+    <cim:ExcSEXS.tc>0</cim:ExcSEXS.tc>
+    <cim:ExcSEXS.emin>-5</cim:ExcSEXS.emin>
+    <cim:ExcSEXS.emax>5</cim:ExcSEXS.emax>
+    <cim:ExcSEXS.efdmin>-5</cim:ExcSEXS.efdmin>
+    <cim:ExcSEXS.efdmax>5</cim:ExcSEXS.efdmax>
+  </cim:ExcSEXS>
+  <cim:GovSteam0 rdf:ID="_0c753838-3a60-55fa-a9fd-5be73d991767">
+    <cim:IdentifiedObject.mRID>0c753838-3a60-55fa-a9fd-5be73d991767</cim:IdentifiedObject.mRID>
+    <cim:IdentifiedObject.name>Gen 1 governor</cim:IdentifiedObject.name>
+    <cim:DynamicsFunctionBlock.enabled>true</cim:DynamicsFunctionBlock.enabled>
+    <cim:TurbineGovernorDynamics.SynchronousMachineDynamics rdf:resource="#_fc124e9a-1b27-5293-b479-2302729ca4dd"/>
+    <cim:GovSteam0.mwbase>1090</cim:GovSteam0.mwbase>
+    <cim:GovSteam0.r>0.2</cim:GovSteam0.r>
+    <cim:GovSteam0.t1>0.001</cim:GovSteam0.t1>
+    <cim:GovSteam0.t2>1</cim:GovSteam0.t2>
+    <cim:GovSteam0.t3>1</cim:GovSteam0.t3>
+    <cim:GovSteam0.dt>0</cim:GovSteam0.dt>
+    <cim:GovSteam0.vmin>0</cim:GovSteam0.vmin>
+    <cim:GovSteam0.vmax>1</cim:GovSteam0.vmax>
+  </cim:GovSteam0>
+  <cim:SynchronousMachineTimeConstantReactance rdf:ID="_e2f4864d-9a06-59df-8c21-c486348b4184">
+    <cim:IdentifiedObject.mRID>e2f4864d-9a06-59df-8c21-c486348b4184</cim:IdentifiedObject.mRID>
+    <cim:IdentifiedObject.name>Gen 2</cim:IdentifiedObject.name>
+    <cim:DynamicsFunctionBlock.enabled>true</cim:DynamicsFunctionBlock.enabled>
+    <cim:SynchronousMachineDynamics.SynchronousMachine rdf:resource="#_85b590c0-15f4-5739-9e0c-1526c18cae2b"/>
+    <cim:RotatingMachineDynamics.inertia>6.3</cim:RotatingMachineDynamics.inertia>
+    <cim:RotatingMachineDynamics.damping>0</cim:RotatingMachineDynamics.damping>
+    <cim:RotatingMachineDynamics.statorResistance>0.0036</cim:RotatingMachineDynamics.statorResistance>
+    <cim:RotatingMachineDynamics.statorLeakageReactance>0.219</cim:RotatingMachineDynamics.statorLeakageReactance>
+    <cim:RotatingMachineDynamics.saturationFactor>0.084</cim:RotatingMachineDynamics.saturationFactor>
+    <cim:RotatingMachineDynamics.saturationFactor120>0.231909653253</cim:RotatingMachineDynamics.saturationFactor120>
+    <cim:SynchronousMachineDetailed.saturationFactorQAxis>0.084</cim:SynchronousMachineDetailed.saturationFactorQAxis>
+    <cim:SynchronousMachineDetailed.saturationFactor120QAxis>0.231909653253</cim:SynchronousMachineDetailed.saturationFactor120QAxis>
+    <cim:SynchronousMachineDetailed.efdBaseRatio>1</cim:SynchronousMachineDetailed.efdBaseRatio>
+    <cim:SynchronousMachineDetailed.ifdBaseType rdf:resource="http://iec.ch/TC57/CIM100#IfdBaseKind.ifag"/>
+    <cim:SynchronousMachineTimeConstantReactance.rotorType rdf:resource="http://iec.ch/TC57/CIM100#RotorKind.roundRotor"/>
+    <cim:SynchronousMachineTimeConstantReactance.modelType rdf:resource="http://iec.ch/TC57/CIM100#SynchronousMachineModelKind.subtransient"/>
+    <cim:SynchronousMachineTimeConstantReactance.ks>0</cim:SynchronousMachineTimeConstantReactance.ks>
+    <cim:SynchronousMachineTimeConstantReactance.tc>0</cim:SynchronousMachineTimeConstantReactance.tc>
+    <cim:SynchronousMachineTimeConstantReactance.xDirectSync>2.57</cim:SynchronousMachineTimeConstantReactance.xDirectSync>
+    <cim:SynchronousMachineTimeConstantReactance.xDirectTrans>0.407</cim:SynchronousMachineTimeConstantReactance.xDirectTrans>
+    <cim:SynchronousMachineTimeConstantReactance.xDirectSubtrans>0.3</cim:SynchronousMachineTimeConstantReactance.xDirectSubtrans>
+    <cim:SynchronousMachineTimeConstantReactance.xQuadSync>2.57</cim:SynchronousMachineTimeConstantReactance.xQuadSync>
+    <cim:SynchronousMachineTimeConstantReactance.xQuadSubtrans>0.301</cim:SynchronousMachineTimeConstantReactance.xQuadSubtrans>
+    <cim:SynchronousMachineTimeConstantReactance.tpdo>9.65</cim:SynchronousMachineTimeConstantReactance.tpdo>
+    <cim:SynchronousMachineTimeConstantReactance.tppdo>0.058</cim:SynchronousMachineTimeConstantReactance.tppdo>
+    <cim:SynchronousMachineTimeConstantReactance.tppqo>0.06</cim:SynchronousMachineTimeConstantReactance.tppqo>
+    <cim:SynchronousMachineTimeConstantReactance.xQuadTrans>0.454</cim:SynchronousMachineTimeConstantReactance.xQuadTrans>
+    <cim:SynchronousMachineTimeConstantReactance.tpqo>1.009</cim:SynchronousMachineTimeConstantReactance.tpqo>
+  </cim:SynchronousMachineTimeConstantReactance>
+  <cim:ExcSEXS rdf:ID="_7bd5ff4b-c69c-57c8-9634-4ce753b6b176">
+    <cim:IdentifiedObject.mRID>7bd5ff4b-c69c-57c8-9634-4ce753b6b176</cim:IdentifiedObject.mRID>
+    <cim:IdentifiedObject.name>Gen 2 exciter</cim:IdentifiedObject.name>
+    <cim:DynamicsFunctionBlock.enabled>true</cim:DynamicsFunctionBlock.enabled>
+    <cim:ExcitationSystemDynamics.SynchronousMachineDynamics rdf:resource="#_e2f4864d-9a06-59df-8c21-c486348b4184"/>
+    <cim:ExcSEXS.k>20</cim:ExcSEXS.k>
+    <cim:ExcSEXS.tatb>1</cim:ExcSEXS.tatb>
+    <cim:ExcSEXS.tb>1</cim:ExcSEXS.tb>
+    <cim:ExcSEXS.te>0.001</cim:ExcSEXS.te>
+    <cim:ExcSEXS.kc>0.08</cim:ExcSEXS.kc>
+    <cim:ExcSEXS.tc>0</cim:ExcSEXS.tc>
+    <cim:ExcSEXS.emin>-5</cim:ExcSEXS.emin>
+    <cim:ExcSEXS.emax>5</cim:ExcSEXS.emax>
+    <cim:ExcSEXS.efdmin>-5</cim:ExcSEXS.efdmin>
+    <cim:ExcSEXS.efdmax>5</cim:ExcSEXS.efdmax>
+  </cim:ExcSEXS>
+  <cim:GovSteam0 rdf:ID="_769a0690-9868-5a4b-85b9-91d550d916ed">
+    <cim:IdentifiedObject.mRID>769a0690-9868-5a4b-85b9-91d550d916ed</cim:IdentifiedObject.mRID>
+    <cim:IdentifiedObject.name>Gen 2 governor</cim:IdentifiedObject.name>
+    <cim:DynamicsFunctionBlock.enabled>true</cim:DynamicsFunctionBlock.enabled>
+    <cim:TurbineGovernorDynamics.SynchronousMachineDynamics rdf:resource="#_e2f4864d-9a06-59df-8c21-c486348b4184"/>
+    <cim:GovSteam0.mwbase>1008</cim:GovSteam0.mwbase>
+    <cim:GovSteam0.r>0.2</cim:GovSteam0.r>
+    <cim:GovSteam0.t1>0.001</cim:GovSteam0.t1>
+    <cim:GovSteam0.t2>1</cim:GovSteam0.t2>
+    <cim:GovSteam0.t3>1</cim:GovSteam0.t3>
+    <cim:GovSteam0.dt>0</cim:GovSteam0.dt>
+    <cim:GovSteam0.vmin>0</cim:GovSteam0.vmin>
+    <cim:GovSteam0.vmax>1</cim:GovSteam0.vmax>
+  </cim:GovSteam0>
+  <cim:SynchronousMachineTimeConstantReactance rdf:ID="_bcad8cc4-93aa-5183-9b4a-b246a104c2de">
+    <cim:IdentifiedObject.mRID>bcad8cc4-93aa-5183-9b4a-b246a104c2de</cim:IdentifiedObject.mRID>
+    <cim:IdentifiedObject.name>Gen 3</cim:IdentifiedObject.name>
+    <cim:DynamicsFunctionBlock.enabled>true</cim:DynamicsFunctionBlock.enabled>
+    <cim:SynchronousMachineDynamics.SynchronousMachine rdf:resource="#_399bf6a7-009a-5529-a232-d8c147f1a3cb"/>
+    <cim:RotatingMachineDynamics.inertia>5.625</cim:RotatingMachineDynamics.inertia>
+    <cim:RotatingMachineDynamics.damping>0</cim:RotatingMachineDynamics.damping>
+    <cim:RotatingMachineDynamics.statorResistance>0.00316</cim:RotatingMachineDynamics.statorResistance>
+    <cim:RotatingMachineDynamics.statorLeakageReactance>0.256</cim:RotatingMachineDynamics.statorLeakageReactance>
+    <cim:RotatingMachineDynamics.saturationFactor>0.05</cim:RotatingMachineDynamics.saturationFactor>
+    <cim:RotatingMachineDynamics.saturationFactor120>0.271748949487</cim:RotatingMachineDynamics.saturationFactor120>
+    <cim:SynchronousMachineDetailed.saturationFactorQAxis>0.05</cim:SynchronousMachineDetailed.saturationFactorQAxis>
+    <cim:SynchronousMachineDetailed.saturationFactor120QAxis>0.271748949487</cim:SynchronousMachineDetailed.saturationFactor120QAxis>
+    <cim:SynchronousMachineDetailed.efdBaseRatio>1</cim:SynchronousMachineDetailed.efdBaseRatio>
+    <cim:SynchronousMachineDetailed.ifdBaseType rdf:resource="http://iec.ch/TC57/CIM100#IfdBaseKind.ifag"/>
+    <cim:SynchronousMachineTimeConstantReactance.rotorType rdf:resource="http://iec.ch/TC57/CIM100#RotorKind.roundRotor"/>
+    <cim:SynchronousMachineTimeConstantReactance.modelType rdf:resource="http://iec.ch/TC57/CIM100#SynchronousMachineModelKind.subtransient"/>
+    <cim:SynchronousMachineTimeConstantReactance.ks>0</cim:SynchronousMachineTimeConstantReactance.ks>
+    <cim:SynchronousMachineTimeConstantReactance.tc>0</cim:SynchronousMachineTimeConstantReactance.tc>
+    <cim:SynchronousMachineTimeConstantReactance.xDirectSync>2.81</cim:SynchronousMachineTimeConstantReactance.xDirectSync>
+    <cim:SynchronousMachineTimeConstantReactance.xDirectTrans>0.509</cim:SynchronousMachineTimeConstantReactance.xDirectTrans>
+    <cim:SynchronousMachineTimeConstantReactance.xDirectSubtrans>0.354</cim:SynchronousMachineTimeConstantReactance.xDirectSubtrans>
+    <cim:SynchronousMachineTimeConstantReactance.xQuadSync>2.62</cim:SynchronousMachineTimeConstantReactance.xQuadSync>
+    <cim:SynchronousMachineTimeConstantReactance.xQuadSubtrans>0.377</cim:SynchronousMachineTimeConstantReactance.xQuadSubtrans>
+    <cim:SynchronousMachineTimeConstantReactance.tpdo>10.041</cim:SynchronousMachineTimeConstantReactance.tpdo>
+    <cim:SynchronousMachineTimeConstantReactance.tppdo>0.065</cim:SynchronousMachineTimeConstantReactance.tppdo>
+    <cim:SynchronousMachineTimeConstantReactance.tppqo>0.094</cim:SynchronousMachineTimeConstantReactance.tppqo>
+    <cim:SynchronousMachineTimeConstantReactance.xQuadTrans>0.601</cim:SynchronousMachineTimeConstantReactance.xQuadTrans>
+    <cim:SynchronousMachineTimeConstantReactance.tpqo>1.22</cim:SynchronousMachineTimeConstantReactance.tpqo>
+  </cim:SynchronousMachineTimeConstantReactance>
+  <cim:ExcSEXS rdf:ID="_678e4856-07d2-5570-9731-82e06f4a3cf1">
+    <cim:IdentifiedObject.mRID>678e4856-07d2-5570-9731-82e06f4a3cf1</cim:IdentifiedObject.mRID>
+    <cim:IdentifiedObject.name>Gen 3 exciter</cim:IdentifiedObject.name>
+    <cim:DynamicsFunctionBlock.enabled>true</cim:DynamicsFunctionBlock.enabled>
+    <cim:ExcitationSystemDynamics.SynchronousMachineDynamics rdf:resource="#_bcad8cc4-93aa-5183-9b4a-b246a104c2de"/>
+    <cim:ExcSEXS.k>20</cim:ExcSEXS.k>
+    <cim:ExcSEXS.tatb>1</cim:ExcSEXS.tatb>
+    <cim:ExcSEXS.tb>1</cim:ExcSEXS.tb>
+    <cim:ExcSEXS.te>0.001</cim:ExcSEXS.te>
+    <cim:ExcSEXS.kc>0.08</cim:ExcSEXS.kc>
+    <cim:ExcSEXS.tc>0</cim:ExcSEXS.tc>
+    <cim:ExcSEXS.emin>-5</cim:ExcSEXS.emin>
+    <cim:ExcSEXS.emax>5</cim:ExcSEXS.emax>
+    <cim:ExcSEXS.efdmin>-5</cim:ExcSEXS.efdmin>
+    <cim:ExcSEXS.efdmax>5</cim:ExcSEXS.efdmax>
+  </cim:ExcSEXS>
+  <cim:GovSteam0 rdf:ID="_c633490e-e734-544f-8232-e17c949e8949">
+    <cim:IdentifiedObject.mRID>c633490e-e734-544f-8232-e17c949e8949</cim:IdentifiedObject.mRID>
+    <cim:IdentifiedObject.name>Gen 3 governor</cim:IdentifiedObject.name>
+    <cim:DynamicsFunctionBlock.enabled>true</cim:DynamicsFunctionBlock.enabled>
+    <cim:TurbineGovernorDynamics.SynchronousMachineDynamics rdf:resource="#_bcad8cc4-93aa-5183-9b4a-b246a104c2de"/>
+    <cim:GovSteam0.mwbase>1485</cim:GovSteam0.mwbase>
+    <cim:GovSteam0.r>0.2</cim:GovSteam0.r>
+    <cim:GovSteam0.t1>0.001</cim:GovSteam0.t1>
+    <cim:GovSteam0.t2>1</cim:GovSteam0.t2>
+    <cim:GovSteam0.t3>1</cim:GovSteam0.t3>
+    <cim:GovSteam0.dt>0</cim:GovSteam0.dt>
+    <cim:GovSteam0.vmin>0</cim:GovSteam0.vmin>
+    <cim:GovSteam0.vmax>1</cim:GovSteam0.vmax>
+  </cim:GovSteam0>
+  <cim:SynchronousMachineTimeConstantReactance rdf:ID="_047b0927-69c4-5d6c-bc97-b9768ee1b5a1">
+    <cim:IdentifiedObject.mRID>047b0927-69c4-5d6c-bc97-b9768ee1b5a1</cim:IdentifiedObject.mRID>
+    <cim:IdentifiedObject.name>Gen 6</cim:IdentifiedObject.name>
+    <cim:DynamicsFunctionBlock.enabled>true</cim:DynamicsFunctionBlock.enabled>
+    <cim:SynchronousMachineDynamics.SynchronousMachine rdf:resource="#_52498aa8-a7e2-52d5-8faa-1c2188429b28"/>
+    <cim:RotatingMachineDynamics.inertia>4.975</cim:RotatingMachineDynamics.inertia>
+    <cim:RotatingMachineDynamics.damping>0</cim:RotatingMachineDynamics.damping>
+    <cim:RotatingMachineDynamics.statorResistance>0.004</cim:RotatingMachineDynamics.statorResistance>
+    <cim:RotatingMachineDynamics.statorLeakageReactance>0.102</cim:RotatingMachineDynamics.statorLeakageReactance>
+    <cim:RotatingMachineDynamics.saturationFactor>0.16</cim:RotatingMachineDynamics.saturationFactor>
+    <cim:RotatingMachineDynamics.saturationFactor120>0.452327596785</cim:RotatingMachineDynamics.saturationFactor120>
+    <cim:SynchronousMachineDetailed.efdBaseRatio>1</cim:SynchronousMachineDetailed.efdBaseRatio>
+    <cim:SynchronousMachineDetailed.ifdBaseType rdf:resource="http://iec.ch/TC57/CIM100#IfdBaseKind.ifag"/>
+    <cim:SynchronousMachineTimeConstantReactance.rotorType rdf:resource="http://iec.ch/TC57/CIM100#RotorKind.salientPole"/>
+    <cim:SynchronousMachineTimeConstantReactance.modelType rdf:resource="http://iec.ch/TC57/CIM100#SynchronousMachineModelKind.subtransient"/>
+    <cim:SynchronousMachineTimeConstantReactance.ks>0</cim:SynchronousMachineTimeConstantReactance.ks>
+    <cim:SynchronousMachineTimeConstantReactance.tc>0</cim:SynchronousMachineTimeConstantReactance.tc>
+    <cim:SynchronousMachineTimeConstantReactance.xDirectSync>0.75</cim:SynchronousMachineTimeConstantReactance.xDirectSync>
+    <cim:SynchronousMachineTimeConstantReactance.xDirectTrans>0.225</cim:SynchronousMachineTimeConstantReactance.xDirectTrans>
+    <cim:SynchronousMachineTimeConstantReactance.xDirectSubtrans>0.154</cim:SynchronousMachineTimeConstantReactance.xDirectSubtrans>
+    <cim:SynchronousMachineTimeConstantReactance.xQuadSync>0.45</cim:SynchronousMachineTimeConstantReactance.xQuadSync>
+    <cim:SynchronousMachineTimeConstantReactance.xQuadSubtrans>0.2</cim:SynchronousMachineTimeConstantReactance.xQuadSubtrans>
+    <cim:SynchronousMachineTimeConstantReactance.tpdo>3</cim:SynchronousMachineTimeConstantReactance.tpdo>
+    <cim:SynchronousMachineTimeConstantReactance.tppdo>0.04</cim:SynchronousMachineTimeConstantReactance.tppdo>
+    <cim:SynchronousMachineTimeConstantReactance.tppqo>0.04</cim:SynchronousMachineTimeConstantReactance.tppqo>
+  </cim:SynchronousMachineTimeConstantReactance>
+  <cim:ExcSEXS rdf:ID="_94b98e59-1609-5323-a7a0-a8207a5ef2e5">
+    <cim:IdentifiedObject.mRID>94b98e59-1609-5323-a7a0-a8207a5ef2e5</cim:IdentifiedObject.mRID>
+    <cim:IdentifiedObject.name>Gen 6 exciter</cim:IdentifiedObject.name>
+    <cim:DynamicsFunctionBlock.enabled>true</cim:DynamicsFunctionBlock.enabled>
+    <cim:ExcitationSystemDynamics.SynchronousMachineDynamics rdf:resource="#_047b0927-69c4-5d6c-bc97-b9768ee1b5a1"/>
+    <cim:ExcSEXS.k>20</cim:ExcSEXS.k>
+    <cim:ExcSEXS.tatb>1</cim:ExcSEXS.tatb>
+    <cim:ExcSEXS.tb>1</cim:ExcSEXS.tb>
+    <cim:ExcSEXS.te>0.001</cim:ExcSEXS.te>
+    <cim:ExcSEXS.kc>0.08</cim:ExcSEXS.kc>
+    <cim:ExcSEXS.tc>0</cim:ExcSEXS.tc>
+    <cim:ExcSEXS.emin>-5</cim:ExcSEXS.emin>
+    <cim:ExcSEXS.emax>5</cim:ExcSEXS.emax>
+    <cim:ExcSEXS.efdmin>-5</cim:ExcSEXS.efdmin>
+    <cim:ExcSEXS.efdmax>5</cim:ExcSEXS.efdmax>
+  </cim:ExcSEXS>
+  <cim:GovSteam0 rdf:ID="_8a9fe5ce-5d25-5061-8ed6-ec25595760bc">
+    <cim:IdentifiedObject.mRID>8a9fe5ce-5d25-5061-8ed6-ec25595760bc</cim:IdentifiedObject.mRID>
+    <cim:IdentifiedObject.name>Gen 6 governor</cim:IdentifiedObject.name>
+    <cim:DynamicsFunctionBlock.enabled>true</cim:DynamicsFunctionBlock.enabled>
+    <cim:TurbineGovernorDynamics.SynchronousMachineDynamics rdf:resource="#_047b0927-69c4-5d6c-bc97-b9768ee1b5a1"/>
+    <cim:GovSteam0.mwbase>74.4</cim:GovSteam0.mwbase>
+    <cim:GovSteam0.r>0.2</cim:GovSteam0.r>
+    <cim:GovSteam0.t1>0.001</cim:GovSteam0.t1>
+    <cim:GovSteam0.t2>1</cim:GovSteam0.t2>
+    <cim:GovSteam0.t3>1</cim:GovSteam0.t3>
+    <cim:GovSteam0.dt>0</cim:GovSteam0.dt>
+    <cim:GovSteam0.vmin>0</cim:GovSteam0.vmin>
+    <cim:GovSteam0.vmax>1</cim:GovSteam0.vmax>
+  </cim:GovSteam0>
+  <cim:SynchronousMachineTimeConstantReactance rdf:ID="_5c4c2f15-5df4-58d1-beea-d67a929c3d74">
+    <cim:IdentifiedObject.mRID>5c4c2f15-5df4-58d1-beea-d67a929c3d74</cim:IdentifiedObject.mRID>
+    <cim:IdentifiedObject.name>Gen 8</cim:IdentifiedObject.name>
+    <cim:DynamicsFunctionBlock.enabled>true</cim:DynamicsFunctionBlock.enabled>
+    <cim:SynchronousMachineDynamics.SynchronousMachine rdf:resource="#_806e9388-cae3-57ee-97ad-eefd89fdf07e"/>
+    <cim:RotatingMachineDynamics.inertia>2.748</cim:RotatingMachineDynamics.inertia>
+    <cim:RotatingMachineDynamics.damping>0</cim:RotatingMachineDynamics.damping>
+    <cim:RotatingMachineDynamics.statorResistance>0.004</cim:RotatingMachineDynamics.statorResistance>
+    <cim:RotatingMachineDynamics.statorLeakageReactance>0.11</cim:RotatingMachineDynamics.statorLeakageReactance>
+    <cim:RotatingMachineDynamics.saturationFactor>0</cim:RotatingMachineDynamics.saturationFactor>
+    <cim:RotatingMachineDynamics.saturationFactor120>0</cim:RotatingMachineDynamics.saturationFactor120>
+    <cim:SynchronousMachineDetailed.efdBaseRatio>1</cim:SynchronousMachineDetailed.efdBaseRatio>
+    <cim:SynchronousMachineDetailed.ifdBaseType rdf:resource="http://iec.ch/TC57/CIM100#IfdBaseKind.ifag"/>
+    <cim:SynchronousMachineTimeConstantReactance.rotorType rdf:resource="http://iec.ch/TC57/CIM100#RotorKind.salientPole"/>
+    <cim:SynchronousMachineTimeConstantReactance.modelType rdf:resource="http://iec.ch/TC57/CIM100#SynchronousMachineModelKind.subtransient"/>
+    <cim:SynchronousMachineTimeConstantReactance.ks>0</cim:SynchronousMachineTimeConstantReactance.ks>
+    <cim:SynchronousMachineTimeConstantReactance.tc>0</cim:SynchronousMachineTimeConstantReactance.tc>
+    <cim:SynchronousMachineTimeConstantReactance.xDirectSync>1.53</cim:SynchronousMachineTimeConstantReactance.xDirectSync>
+    <cim:SynchronousMachineTimeConstantReactance.xDirectTrans>0.31</cim:SynchronousMachineTimeConstantReactance.xDirectTrans>
+    <cim:SynchronousMachineTimeConstantReactance.xDirectSubtrans>0.275</cim:SynchronousMachineTimeConstantReactance.xDirectSubtrans>
+    <cim:SynchronousMachineTimeConstantReactance.xQuadSync>0.99</cim:SynchronousMachineTimeConstantReactance.xQuadSync>
+    <cim:SynchronousMachineTimeConstantReactance.xQuadSubtrans>0.58</cim:SynchronousMachineTimeConstantReactance.xQuadSubtrans>
+    <cim:SynchronousMachineTimeConstantReactance.tpdo>8.4</cim:SynchronousMachineTimeConstantReactance.tpdo>
+    <cim:SynchronousMachineTimeConstantReactance.tppdo>0.096</cim:SynchronousMachineTimeConstantReactance.tppdo>
+    <cim:SynchronousMachineTimeConstantReactance.tppqo>0.56</cim:SynchronousMachineTimeConstantReactance.tppqo>
+  </cim:SynchronousMachineTimeConstantReactance>
+  <cim:ExcSEXS rdf:ID="_c0e25842-724d-575c-9b12-e8e47c62b087">
+    <cim:IdentifiedObject.mRID>c0e25842-724d-575c-9b12-e8e47c62b087</cim:IdentifiedObject.mRID>
+    <cim:IdentifiedObject.name>Gen 8 exciter</cim:IdentifiedObject.name>
+    <cim:DynamicsFunctionBlock.enabled>true</cim:DynamicsFunctionBlock.enabled>
+    <cim:ExcitationSystemDynamics.SynchronousMachineDynamics rdf:resource="#_5c4c2f15-5df4-58d1-beea-d67a929c3d74"/>
+    <cim:ExcSEXS.k>20</cim:ExcSEXS.k>
+    <cim:ExcSEXS.tatb>1</cim:ExcSEXS.tatb>
+    <cim:ExcSEXS.tb>1</cim:ExcSEXS.tb>
+    <cim:ExcSEXS.te>0.001</cim:ExcSEXS.te>
+    <cim:ExcSEXS.kc>0.08</cim:ExcSEXS.kc>
+    <cim:ExcSEXS.tc>0</cim:ExcSEXS.tc>
+    <cim:ExcSEXS.emin>-5</cim:ExcSEXS.emin>
+    <cim:ExcSEXS.emax>5</cim:ExcSEXS.emax>
+    <cim:ExcSEXS.efdmin>-5</cim:ExcSEXS.efdmin>
+    <cim:ExcSEXS.efdmax>5</cim:ExcSEXS.efdmax>
+  </cim:ExcSEXS>
+  <cim:GovSteam0 rdf:ID="_a41aa359-5d8e-5021-9f8a-c2ee50b935da">
+    <cim:IdentifiedObject.mRID>a41aa359-5d8e-5021-9f8a-c2ee50b935da</cim:IdentifiedObject.mRID>
+    <cim:IdentifiedObject.name>Gen 8 governor</cim:IdentifiedObject.name>
+    <cim:DynamicsFunctionBlock.enabled>true</cim:DynamicsFunctionBlock.enabled>
+    <cim:TurbineGovernorDynamics.SynchronousMachineDynamics rdf:resource="#_5c4c2f15-5df4-58d1-beea-d67a929c3d74"/>
+    <cim:GovSteam0.mwbase>228</cim:GovSteam0.mwbase>
+    <cim:GovSteam0.r>0.2</cim:GovSteam0.r>
+    <cim:GovSteam0.t1>0.001</cim:GovSteam0.t1>
+    <cim:GovSteam0.t2>1</cim:GovSteam0.t2>
+    <cim:GovSteam0.t3>1</cim:GovSteam0.t3>
+    <cim:GovSteam0.dt>0</cim:GovSteam0.dt>
+    <cim:GovSteam0.vmin>0</cim:GovSteam0.vmin>
+    <cim:GovSteam0.vmax>1</cim:GovSteam0.vmax>
+  </cim:GovSteam0>
+</rdf:RDF>
