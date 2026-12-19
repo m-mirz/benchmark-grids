@@ -252,72 +252,79 @@ archive hash above. Regenerate `converted/` if the UCTE sources changed.
 
 ## `dynawo/`
 
-Four example cases from Dynawo, RTE's open-source time-domain simulator, used
-by gridoxide's Dynawo `.dyd`/`.par` reader and its RMS dynamics reference
-tests. Copied unmodified (byte-identical to the commit below); only
-the reference curves are renamed.
+Cases from Dynawo, RTE's open-source time-domain simulator, each
+with the curves its own solver recorded, used by gridoxide's Dynawo
+`.dyd`/`.par` reader and its RMS dynamics reference tests. Copied unmodified
+(byte-identical to the commits below); only the reference curves are renamed.
 
 - **Upstream**: https://github.com/dynawo/dynawo
-- **Commit**: `6c7e694ab654296b539ebce5a5f9871c8b3a1852` on `master`
-  (2026-10-05). Not a release. The pin was recovered by comparing blob hashes
-  after the files had been copied: this is the newest commit at which all
-  eight files match. The very next commit that touches them (`11ddacc`,
-  2026-10-16) renames the `.crv` bus voltage variables and rewrites the
-  `.dyd` `OMEGA_REF` connections of `ieee14/`.
-- **Commit of `wscc9_fault/` and `ieee14_fault/`**:
-  `ee3e8412b7461501acd8d2d937f81eedb29e917b`.
+- **Commit of `kundur13/`**: `6c7e694ab654296b539ebce5a5f9871c8b3a1852` on
+  `master` (2026-10-05). Not a release. The pin was recovered by comparing blob
+  hashes after the files had been copied.
+- **Commit of the others**: `ee3e8412b7461501acd8d2d937f81eedb29e917b`.
 
 | Path | Upstream path | What it is |
 |---|---|---|
-| `ieee14/IEEE14.{dyd,par,crv,iidm}` | `examples/DynaWaltz/IEEE14/IEEE14_GeneratorDisconnections/` | The IEEE 14-bus case: its IIDM network, model architecture, parameters and recorded curves. Five machines, three `GeneratorSynchronousFourWindings` and two `GeneratorSynchronousThreeWindings`. |
 | `kundur13/KundurExample13_SetPoint.dyd`, `KundurExample13.{par,crv}` | `examples/DynaSwing/Kundur_Example13/` | Kundur's *Power System Stability and Control* Example 13.2: one machine with no regulators against an infinite bus over two parallel lines, a bolted fault and a line trip. |
 | `kundur13/reference_setpoint.csv` | `examples/DynaSwing/Kundur_Example13/reference/outputs_SetPoint/curves/curves.csv` | Dynawo's own solver's trajectories for that case, as committed upstream. |
 | `wscc9_fault/WSCC9.{dyd,par,crv,iidm}` | `examples/DynaSwing/WSCC9/WSCC9_Fault/` | WSCC's nine buses and three machines, with saturation, step-up transformers inside the generators and loads that follow the voltage by an exponent. A fault at bus 2 from 1.0 to 1.1 s, with a reactance of 1e-4 pu. |
-| `ieee14_fault/IEEE14.{dyd,par,crv,iidm}` | `examples/DynaSwing/IEEE14/IEEE14_Fault/` | The IEEE 14-bus case with the same parts in its five machines and its loads, and the same fault at bus 2. Not the case in `ieee14/`, whose loads are behind tap changers. |
-| `wscc9_fault/reference.csv`, `ieee14_fault/reference.csv` | `reference/outputs/curves/curves.csv` of each | Dynawo's own solver's trajectories, as committed upstream. |
+| `ieee14_fault/IEEE14.{dyd,par,crv,iidm}` | `examples/DynaSwing/IEEE14/IEEE14_Fault/` | The IEEE 14-bus case with the same parts in its five machines and its loads, and the same fault at bus 2. |
+| `ieee57/IEEE57.{dyd,par,iidm}` | `nrt/data/IEEE57/IEEE57_BasicTestCases/IEEE57_2_DisconnectGroup/` | The IEEE 57-bus case, seven machines with the same parts, from Dynawo's regression tests. Its loads have no model, and follow the voltage by the exponents in the network's parameters. Four events have curves for it, below. |
+| `ieee57/reference_fault.csv` | `examples/DynaSwing/IEEE57/IEEE57_Fault/reference/outputs/curves/curves.csv` | A fault at bus 12 from 1.0 to 1.1 s, with a resistance and a reactance of 1e-4 pu each. |
+| `ieee57/reference_machine_trip.csv` | `nrt/data/IEEE57/IEEE57_BasicTestCases/IEEE57_2_DisconnectGroup/reference/outputs/curves/curves.csv` | The machine at bus 12 disconnected at 1.0 s. |
+| `ieee57/reference_line_trip.csv` | `nrt/data/IEEE57/IEEE57_BasicTestCases/IEEE57_3_DisconnectLine/reference/outputs/curves/curves.csv` | The line from bus 6 to bus 8 opened at bus 6 at 1.0 s, and left energised from bus 8. |
+| `ieee57/reference_load_step.csv` | `nrt/data/IEEE57/IEEE57_BasicTestCases/IEEE57_1_StepLoad/reference/outputs/curves/curves.csv` | The load at bus 9 doubled at 1.0 s, from 121 MW and 26 Mvar. |
+| `ieee30_fault/IEEE30.{dyd,par,crv,iidm}` | `nrt/data/IEEE30/IEEE30_BasicTestCases/IEEE30_NodeFault/` | The IEEE 30-bus case, six machines, from Dynawo's regression tests. The same fault at bus 2. |
+| `ieee118_fault/IEEE118.{dyd,par,crv,iidm}` | `nrt/data/IEEE118/IEEE118_BasicTestCases/IEEE118_NodeFault/` | The IEEE 118-bus case, 54 machines, from Dynawo's regression tests. The same fault at bus 19. |
+| `reference.csv` of the other cases | `reference/outputs/curves/curves.csv` of each | Dynawo's own solver's trajectories, as committed upstream. |
 
-The IEEE 14 case's own timeline records `PMIN : activation` on two
-generators: its governors hit their minimum-power limits. A consumer that
-does not model those limits should expect it to diverge from Dynawo for that
-reason.
+The four IEEE 57 cases upstream have the same network and the same parameters of
+machines and loads, so their inputs are here once. The `.dyd` states the machine
+trip; the other events are in the table.
 
 ### Licensing
 
 Mozilla Public License 2.0 (`dynawo/LICENSE`, copied from the repository
-root's `LICENSE.txt`). Copyright (c) RTE, 2015-2019 or 2015-2020 as each
-file's own header states.
+root's `LICENSE.txt`). Copyright (c) RTE, with the years in each
+file's own header.
 
 ### Updating
 
 Copy the same paths from a newer commit and update the commit and date above.
-Check `ieee14/` against its consumers first: upstream renames variables in
-these files.
 
 ## `cgmes-dynamics/`
 
-Two small grids written as CGMES 3.0 EQ, SSH, TP and DY files, for reading
-machines' dynamic data from CGMES. Not copies: `scripts/generate_cgmes_dynamics.py`
-holds the data, taken from the sources below, and writes the files, the same
-bytes each time.
+Two of the cases in [`dynawo/`](#dynawo) written as CGMES 3.0 EQ, SSH, TP and DY
+files, for reading machines' dynamic data from CGMES. Not copies:
+`scripts/generate_cgmes_dynamics.py` writes them, the same bytes each time. The
+curves to check them against are Dynawo's, in `dynawo/`.
 
-| Path | Grid | Data from |
-|---|---|---|
-| `kundur13/` | Kundur's *Power System Stability and Control* Example 13.2: one machine without regulators, a transformer and two lines to an infinite bus, at 50 Hz | Dynawo, `examples/DynaSwing/Kundur_Example13/` (SetPoint), at the commit given for [`dynawo/`](#dynawo) |
-| `two_area/` | Kundur's two-area system: 11 buses and four classical machines without regulators, at 60 Hz | [VeraGrid](https://github.com/SanPen/VeraGrid), `benchmarks/dynamics_andes/kundur_ieee_no_shunt.json` (an ANDES case), at commit `e16fa2b0b05a879a062b876b7d02c6d64799d8b6` (2026-11-16) |
+| Path | Grid | Made from | Curves |
+|---|---|---|---|
+| `kundur13/` | Kundur's *Power System Stability and Control* Example 13.2: one machine without regulators, a transformer and two lines to an infinite bus, at 50 Hz | `examples/DynaSwing/Kundur_Example13/` (SetPoint); the data is in the script | `dynawo/kundur13/reference_setpoint.csv` |
+| `ieee14/` | The IEEE 14-bus case: five machines of both rotor types, four of which saturate, with regulators and governors, and loads that follow the voltage by an exponent | `dynawo/ieee14_fault/`, which the script reads | `dynawo/ieee14_fault/reference.csv` |
 
-The curves to check `kundur13/` against are Dynawo's, in
-`dynawo/kundur13/reference_setpoint.csv`. `two_area/two_area_andes.csv` has
-ANDES 2.0.0's for `two_area/`, every 50 ms: a bolted fault at bus 8 at 1.0 s,
-cleared at 1.1 s by tripping `Line_8`, one of the two lines to bus 9, with
-constant-impedance loads. `scripts/two_area_andes.py` wrote it, from VeraGrid's
-file and with a step of 0.5 ms.
+What CGMES states otherwise in `ieee14/`:
+
+- Dynawo's regulators and governors act at once. The nearest classes, `ExcSEXS`
+  and `GovSteam0`, require time constants above zero, which are 1 ms here.
+- Saturation is given by its factors at 1.0 and 1.2 per unit, which Dynawo's
+  curve goes through. Salient poles have none on the q axis.
+- The step-up transformer inside four of the machines is a branch, so there are
+  18 buses. Each machine holds the voltage it has at its own side of it, from
+  the bus voltage and power the IIDM file records.
+- Load 4 gives 3.9 Mvar, which a CGMES load must not. A capacitor gives it here,
+  with the square of the voltage instead of the load's power of 2.5.
+
+Both grids pass CGMES 3.0's SHACL constraints (`cimox validate --not-solved`),
+but for a note that there is no boundary file.
 
 ### Licensing
 
 Mozilla Public License 2.0 (`cgmes-dynamics/LICENSE`): the files derive from
-Dynawo's (Copyright (c) RTE and others) and VeraGrid's, both under it.
+Dynawo's (Copyright (c) RTE and others).
 
 ### Updating
 
-Change the data in `scripts/generate_cgmes_dynamics.py` and run it. cimlens
-keeps a copy of both grids for its tests.
+Run `scripts/generate_cgmes_dynamics.py` after a change to it or to
+`dynawo/ieee14_fault/`.

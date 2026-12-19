@@ -1,0 +1,437 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:cim="http://iec.ch/TC57/CIM100#" xmlns:md="http://iec.ch/TC57/61970-552/ModelDescription/1#">
+  <md:FullModel rdf:about="urn:uuid:ea7a9378-eb0a-525e-9d7c-7038a32046a8">
+    <md:Model.created>2026-12-18T00:00:00Z</md:Model.created>
+    <md:Model.scenarioTime>2026-12-18T00:00:00Z</md:Model.scenarioTime>
+    <md:Model.description>ieee14, a test grid for dynamics</md:Model.description>
+    <md:Model.version>1</md:Model.version>
+    <md:Model.modelingAuthoritySet>https://github.com/m-mirz/gridoxide</md:Model.modelingAuthoritySet>
+    <md:Model.profile>http://iec.ch/TC57/ns/CIM/SteadyStateHypothesis-EU/3.0</md:Model.profile>
+    <md:Model.DependentOn rdf:resource="urn:uuid:829fbe6e-6b2c-5009-8fda-f33fc46c664d"/>
+  </md:FullModel>
+  <cim:Terminal rdf:about="#_fcb25f2d-3a86-5b89-a151-2295c60a85bb">
+    <cim:ACDCTerminal.connected>true</cim:ACDCTerminal.connected>
+  </cim:Terminal>
+  <cim:Terminal rdf:about="#_9ac844f9-39d5-546d-8d7b-b17f9615313d">
+    <cim:ACDCTerminal.connected>true</cim:ACDCTerminal.connected>
+  </cim:Terminal>
+  <cim:ACLineSegment rdf:about="#_177606e8-993d-58d5-860a-2e6e54440d15">
+    <cim:Equipment.inService>true</cim:Equipment.inService>
+  </cim:ACLineSegment>
+  <cim:Terminal rdf:about="#_44d3a243-90fa-5134-8508-df58f62ce025">
+    <cim:ACDCTerminal.connected>true</cim:ACDCTerminal.connected>
+  </cim:Terminal>
+  <cim:Terminal rdf:about="#_4f89677e-1d08-5e6d-b7be-921c84f4f5b0">
+    <cim:ACDCTerminal.connected>true</cim:ACDCTerminal.connected>
+  </cim:Terminal>
+  <cim:ACLineSegment rdf:about="#_19f04604-3e4b-5bb3-af7d-16801a6e6a46">
+    <cim:Equipment.inService>true</cim:Equipment.inService>
+  </cim:ACLineSegment>
+  <cim:Terminal rdf:about="#_5616c792-cc3d-50cc-95d3-7bb7ccc86c95">
+    <cim:ACDCTerminal.connected>true</cim:ACDCTerminal.connected>
+  </cim:Terminal>
+  <cim:Terminal rdf:about="#_414b8303-2255-543f-9da8-e18a8ed54e33">
+    <cim:ACDCTerminal.connected>true</cim:ACDCTerminal.connected>
+  </cim:Terminal>
+  <cim:ACLineSegment rdf:about="#_cd7bf5b4-88ee-59c4-8dba-499927b87f1c">
+    <cim:Equipment.inService>true</cim:Equipment.inService>
+  </cim:ACLineSegment>
+  <cim:Terminal rdf:about="#_9d02aa17-1820-59de-ab1c-e634b2eec5a1">
+    <cim:ACDCTerminal.connected>true</cim:ACDCTerminal.connected>
+  </cim:Terminal>
+  <cim:Terminal rdf:about="#_2b4650ad-880c-5993-9f0a-58677a943d81">
+    <cim:ACDCTerminal.connected>true</cim:ACDCTerminal.connected>
+  </cim:Terminal>
+  <cim:ACLineSegment rdf:about="#_9c622e74-e316-5752-9da1-6b4b4b52d9a2">
+    <cim:Equipment.inService>true</cim:Equipment.inService>
+  </cim:ACLineSegment>
+  <cim:Terminal rdf:about="#_8dee9a8e-f89b-5ff9-a216-47dc3ccd3f1e">
+    <cim:ACDCTerminal.connected>true</cim:ACDCTerminal.connected>
+  </cim:Terminal>
+  <cim:Terminal rdf:about="#_967b577d-9cca-5abf-bb5a-7775e7aa39cb">
+    <cim:ACDCTerminal.connected>true</cim:ACDCTerminal.connected>
+  </cim:Terminal>
+  <cim:ACLineSegment rdf:about="#_c8c6494b-c6a6-5ae7-bc96-39a8eec24513">
+    <cim:Equipment.inService>true</cim:Equipment.inService>
+  </cim:ACLineSegment>
+  <cim:Terminal rdf:about="#_fdb65d33-d096-5cbc-989f-8108a673a02b">
+    <cim:ACDCTerminal.connected>true</cim:ACDCTerminal.connected>
+  </cim:Terminal>
+  <cim:Terminal rdf:about="#_67ae1f16-3fc1-5e50-960e-7d5e2e5bf9ca">
+    <cim:ACDCTerminal.connected>true</cim:ACDCTerminal.connected>
+  </cim:Terminal>
+  <cim:ACLineSegment rdf:about="#_3cc521fc-9730-5e50-a28f-383d85be725c">
+    <cim:Equipment.inService>true</cim:Equipment.inService>
+  </cim:ACLineSegment>
+  <cim:Terminal rdf:about="#_4a87671b-ed8a-57fd-8b4b-59a831daaba1">
+    <cim:ACDCTerminal.connected>true</cim:ACDCTerminal.connected>
+  </cim:Terminal>
+  <cim:Terminal rdf:about="#_fe9bec8a-194b-5fff-acb7-048b9a67acc5">
+    <cim:ACDCTerminal.connected>true</cim:ACDCTerminal.connected>
+  </cim:Terminal>
+  <cim:ACLineSegment rdf:about="#_9eec57b8-bf92-5722-85c3-aac13584f732">
+    <cim:Equipment.inService>true</cim:Equipment.inService>
+  </cim:ACLineSegment>
+  <cim:Terminal rdf:about="#_26aab710-7c98-5db2-b828-444b37cf9e22">
+    <cim:ACDCTerminal.connected>true</cim:ACDCTerminal.connected>
+  </cim:Terminal>
+  <cim:Terminal rdf:about="#_f4645cbe-8773-533d-b720-1eb6afffb9a3">
+    <cim:ACDCTerminal.connected>true</cim:ACDCTerminal.connected>
+  </cim:Terminal>
+  <cim:ACLineSegment rdf:about="#_65145740-658d-581c-bc9e-8bc9393368b5">
+    <cim:Equipment.inService>true</cim:Equipment.inService>
+  </cim:ACLineSegment>
+  <cim:Terminal rdf:about="#_e937d64d-03c2-53e1-bd6e-147d055497ca">
+    <cim:ACDCTerminal.connected>true</cim:ACDCTerminal.connected>
+  </cim:Terminal>
+  <cim:Terminal rdf:about="#_8c42e927-e544-5a2a-b33b-ab60d37beb2b">
+    <cim:ACDCTerminal.connected>true</cim:ACDCTerminal.connected>
+  </cim:Terminal>
+  <cim:ACLineSegment rdf:about="#_91334a74-94cf-5f50-830c-78d31fb034c8">
+    <cim:Equipment.inService>true</cim:Equipment.inService>
+  </cim:ACLineSegment>
+  <cim:Terminal rdf:about="#_a39a84b5-24dd-5adf-ac90-9741ddf319bc">
+    <cim:ACDCTerminal.connected>true</cim:ACDCTerminal.connected>
+  </cim:Terminal>
+  <cim:Terminal rdf:about="#_025b4b7d-c87c-506d-b88f-7d8734de9b69">
+    <cim:ACDCTerminal.connected>true</cim:ACDCTerminal.connected>
+  </cim:Terminal>
+  <cim:ACLineSegment rdf:about="#_027445fc-021d-5ee4-93af-1927ed96f012">
+    <cim:Equipment.inService>true</cim:Equipment.inService>
+  </cim:ACLineSegment>
+  <cim:Terminal rdf:about="#_5cf07e1c-e923-5c2c-9441-c8db747c610e">
+    <cim:ACDCTerminal.connected>true</cim:ACDCTerminal.connected>
+  </cim:Terminal>
+  <cim:Terminal rdf:about="#_7f3c521d-6e20-5255-934f-80cc4b85b60c">
+    <cim:ACDCTerminal.connected>true</cim:ACDCTerminal.connected>
+  </cim:Terminal>
+  <cim:ACLineSegment rdf:about="#_7722d8ea-5079-521a-baf7-b79841a758f5">
+    <cim:Equipment.inService>true</cim:Equipment.inService>
+  </cim:ACLineSegment>
+  <cim:Terminal rdf:about="#_5c28a42c-0dbc-5b0f-bcec-a6da706f07d4">
+    <cim:ACDCTerminal.connected>true</cim:ACDCTerminal.connected>
+  </cim:Terminal>
+  <cim:Terminal rdf:about="#_24f3d948-abf3-58af-93ee-97ca3aac3a58">
+    <cim:ACDCTerminal.connected>true</cim:ACDCTerminal.connected>
+  </cim:Terminal>
+  <cim:ACLineSegment rdf:about="#_8c7b76d2-2b42-5e39-8225-c92092f3b876">
+    <cim:Equipment.inService>true</cim:Equipment.inService>
+  </cim:ACLineSegment>
+  <cim:Terminal rdf:about="#_45bb7260-03c4-5087-8001-13cfae88d200">
+    <cim:ACDCTerminal.connected>true</cim:ACDCTerminal.connected>
+  </cim:Terminal>
+  <cim:Terminal rdf:about="#_1189173c-136f-563f-bb5d-f9f7d9bb4a85">
+    <cim:ACDCTerminal.connected>true</cim:ACDCTerminal.connected>
+  </cim:Terminal>
+  <cim:ACLineSegment rdf:about="#_a903e8b0-4dfc-5f3c-af85-0b979e1d9322">
+    <cim:Equipment.inService>true</cim:Equipment.inService>
+  </cim:ACLineSegment>
+  <cim:Terminal rdf:about="#_f335df86-109e-5582-8f68-755bb50b8f15">
+    <cim:ACDCTerminal.connected>true</cim:ACDCTerminal.connected>
+  </cim:Terminal>
+  <cim:Terminal rdf:about="#_0459c8fe-9d9b-531e-be3c-c25757f3ff26">
+    <cim:ACDCTerminal.connected>true</cim:ACDCTerminal.connected>
+  </cim:Terminal>
+  <cim:ACLineSegment rdf:about="#_8fcb4e4f-3ccf-5d8e-8c84-e85ee523d2b6">
+    <cim:Equipment.inService>true</cim:Equipment.inService>
+  </cim:ACLineSegment>
+  <cim:Terminal rdf:about="#_94d7a165-0d53-54c8-8399-018c5ab738e5">
+    <cim:ACDCTerminal.connected>true</cim:ACDCTerminal.connected>
+  </cim:Terminal>
+  <cim:Terminal rdf:about="#_5df1f246-dce7-532b-be53-3aa1a6604df3">
+    <cim:ACDCTerminal.connected>true</cim:ACDCTerminal.connected>
+  </cim:Terminal>
+  <cim:ACLineSegment rdf:about="#_e06e842e-6dbd-5373-b52b-ff25fa7b08d2">
+    <cim:Equipment.inService>true</cim:Equipment.inService>
+  </cim:ACLineSegment>
+  <cim:Terminal rdf:about="#_3dd90f51-e6ad-5f88-99b5-0934bfd412de">
+    <cim:ACDCTerminal.connected>true</cim:ACDCTerminal.connected>
+  </cim:Terminal>
+  <cim:Terminal rdf:about="#_5b0bf876-6596-56dd-b736-a12d9388609a">
+    <cim:ACDCTerminal.connected>true</cim:ACDCTerminal.connected>
+  </cim:Terminal>
+  <cim:ACLineSegment rdf:about="#_82d4d107-fe8b-563f-b53c-0697622949e0">
+    <cim:Equipment.inService>true</cim:Equipment.inService>
+  </cim:ACLineSegment>
+  <cim:Terminal rdf:about="#_baa9e0f2-b56a-509e-a031-1f3031642efd">
+    <cim:ACDCTerminal.connected>true</cim:ACDCTerminal.connected>
+  </cim:Terminal>
+  <cim:Terminal rdf:about="#_399836ab-d661-5975-ae5d-56fda44e5f31">
+    <cim:ACDCTerminal.connected>true</cim:ACDCTerminal.connected>
+  </cim:Terminal>
+  <cim:ACLineSegment rdf:about="#_8528cf38-8cdf-50a7-a5ba-7114585cc47b">
+    <cim:Equipment.inService>true</cim:Equipment.inService>
+  </cim:ACLineSegment>
+  <cim:Terminal rdf:about="#_ffdae082-f4e0-5d39-932b-d216b75b0aa1">
+    <cim:ACDCTerminal.connected>true</cim:ACDCTerminal.connected>
+  </cim:Terminal>
+  <cim:Terminal rdf:about="#_2eea1049-60cc-5483-9fb0-b15146f5b643">
+    <cim:ACDCTerminal.connected>true</cim:ACDCTerminal.connected>
+  </cim:Terminal>
+  <cim:PowerTransformer rdf:about="#_24f377ba-4a1e-54fa-a253-e346ea8ad436">
+    <cim:Equipment.inService>true</cim:Equipment.inService>
+  </cim:PowerTransformer>
+  <cim:Terminal rdf:about="#_56ff43a5-c834-5b19-afe8-948bfdff068b">
+    <cim:ACDCTerminal.connected>true</cim:ACDCTerminal.connected>
+  </cim:Terminal>
+  <cim:Terminal rdf:about="#_d451ec00-f306-5378-aedf-7ec978eec729">
+    <cim:ACDCTerminal.connected>true</cim:ACDCTerminal.connected>
+  </cim:Terminal>
+  <cim:PowerTransformer rdf:about="#_2352a1ff-d8bc-582a-b085-91d2d8153289">
+    <cim:Equipment.inService>true</cim:Equipment.inService>
+  </cim:PowerTransformer>
+  <cim:Terminal rdf:about="#_d1fee90a-ccff-50ee-86b5-52c6b122a95c">
+    <cim:ACDCTerminal.connected>true</cim:ACDCTerminal.connected>
+  </cim:Terminal>
+  <cim:Terminal rdf:about="#_cbc20533-21d7-5558-b58f-5e3bdbbc0d58">
+    <cim:ACDCTerminal.connected>true</cim:ACDCTerminal.connected>
+  </cim:Terminal>
+  <cim:PowerTransformer rdf:about="#_56b3c88f-cc4e-54c0-8b98-0b534c16470b">
+    <cim:Equipment.inService>true</cim:Equipment.inService>
+  </cim:PowerTransformer>
+  <cim:Terminal rdf:about="#_6e675685-2128-5bfe-bd49-166a8d5081f4">
+    <cim:ACDCTerminal.connected>true</cim:ACDCTerminal.connected>
+  </cim:Terminal>
+  <cim:LinearShuntCompensator rdf:about="#_4c7838e5-bfd6-55ca-808c-af0cef41c9b7">
+    <cim:Equipment.inService>true</cim:Equipment.inService>
+    <cim:RegulatingCondEq.controlEnabled>false</cim:RegulatingCondEq.controlEnabled>
+    <cim:ShuntCompensator.sections>1</cim:ShuntCompensator.sections>
+  </cim:LinearShuntCompensator>
+  <cim:Terminal rdf:about="#_252c82de-e2ec-5078-9b33-8fc6793a78f7">
+    <cim:ACDCTerminal.connected>true</cim:ACDCTerminal.connected>
+  </cim:Terminal>
+  <cim:EnergyConsumer rdf:about="#_36bc3c46-a216-5572-bfad-1ca637ad1784">
+    <cim:Equipment.inService>true</cim:Equipment.inService>
+    <cim:EnergyConsumer.p>9</cim:EnergyConsumer.p>
+    <cim:EnergyConsumer.q>5.8</cim:EnergyConsumer.q>
+  </cim:EnergyConsumer>
+  <cim:Terminal rdf:about="#_a95e5b9d-23d0-52e0-bfb7-62bbc614316c">
+    <cim:ACDCTerminal.connected>true</cim:ACDCTerminal.connected>
+  </cim:Terminal>
+  <cim:EnergyConsumer rdf:about="#_fba3f6e7-349e-5fd2-9556-a7bc84b9b704">
+    <cim:Equipment.inService>true</cim:Equipment.inService>
+    <cim:EnergyConsumer.p>3.5</cim:EnergyConsumer.p>
+    <cim:EnergyConsumer.q>1.8</cim:EnergyConsumer.q>
+  </cim:EnergyConsumer>
+  <cim:Terminal rdf:about="#_6f0aa04e-498f-5fc3-88b8-2d756dc892be">
+    <cim:ACDCTerminal.connected>true</cim:ACDCTerminal.connected>
+  </cim:Terminal>
+  <cim:EnergyConsumer rdf:about="#_31d47d13-1723-57ed-a16e-85d64d9a902d">
+    <cim:Equipment.inService>true</cim:Equipment.inService>
+    <cim:EnergyConsumer.p>6.1</cim:EnergyConsumer.p>
+    <cim:EnergyConsumer.q>1.6</cim:EnergyConsumer.q>
+  </cim:EnergyConsumer>
+  <cim:Terminal rdf:about="#_75c5aaef-799f-51f9-8c32-1fc93764487e">
+    <cim:ACDCTerminal.connected>true</cim:ACDCTerminal.connected>
+  </cim:Terminal>
+  <cim:EnergyConsumer rdf:about="#_f646c74c-04cb-5123-bd00-f7133e4131e7">
+    <cim:Equipment.inService>true</cim:Equipment.inService>
+    <cim:EnergyConsumer.p>13.5</cim:EnergyConsumer.p>
+    <cim:EnergyConsumer.q>5.8</cim:EnergyConsumer.q>
+  </cim:EnergyConsumer>
+  <cim:Terminal rdf:about="#_010ae43c-f64f-52c0-b428-fd631b0d9cc9">
+    <cim:ACDCTerminal.connected>true</cim:ACDCTerminal.connected>
+  </cim:Terminal>
+  <cim:EnergyConsumer rdf:about="#_e8ece07a-8723-5f41-83e4-2db0096a2f01">
+    <cim:Equipment.inService>true</cim:Equipment.inService>
+    <cim:EnergyConsumer.p>14.9</cim:EnergyConsumer.p>
+    <cim:EnergyConsumer.q>5</cim:EnergyConsumer.q>
+  </cim:EnergyConsumer>
+  <cim:Terminal rdf:about="#_111779e0-e5f4-5dba-a482-6d63fa825158">
+    <cim:ACDCTerminal.connected>true</cim:ACDCTerminal.connected>
+  </cim:Terminal>
+  <cim:EnergyConsumer rdf:about="#_035ec6b3-f101-51d3-aed7-0875cdce8988">
+    <cim:Equipment.inService>true</cim:Equipment.inService>
+    <cim:EnergyConsumer.p>21.7</cim:EnergyConsumer.p>
+    <cim:EnergyConsumer.q>12.7</cim:EnergyConsumer.q>
+  </cim:EnergyConsumer>
+  <cim:Terminal rdf:about="#_b59acf00-ab27-55e0-951f-96a4a0e05b42">
+    <cim:ACDCTerminal.connected>true</cim:ACDCTerminal.connected>
+  </cim:Terminal>
+  <cim:EnergyConsumer rdf:about="#_2e9cfaeb-f8ea-5244-b26a-2591b9db8a2c">
+    <cim:Equipment.inService>true</cim:Equipment.inService>
+    <cim:EnergyConsumer.p>94.2</cim:EnergyConsumer.p>
+    <cim:EnergyConsumer.q>19</cim:EnergyConsumer.q>
+  </cim:EnergyConsumer>
+  <cim:Terminal rdf:about="#_5e8009c0-2895-5f9a-b491-90bd414ba54a">
+    <cim:ACDCTerminal.connected>true</cim:ACDCTerminal.connected>
+  </cim:Terminal>
+  <cim:EnergyConsumer rdf:about="#_e5f19e1c-18e8-5eba-bc69-0cec4188a559">
+    <cim:Equipment.inService>true</cim:Equipment.inService>
+    <cim:EnergyConsumer.p>29.5</cim:EnergyConsumer.p>
+    <cim:EnergyConsumer.q>16.6</cim:EnergyConsumer.q>
+  </cim:EnergyConsumer>
+  <cim:Terminal rdf:about="#_6dcf06af-6de0-53e1-ac67-4ba5db012a32">
+    <cim:ACDCTerminal.connected>true</cim:ACDCTerminal.connected>
+  </cim:Terminal>
+  <cim:LinearShuntCompensator rdf:about="#_d549f444-86f7-5b44-9676-72330dee1fbf">
+    <cim:Equipment.inService>true</cim:Equipment.inService>
+    <cim:RegulatingCondEq.controlEnabled>false</cim:RegulatingCondEq.controlEnabled>
+    <cim:ShuntCompensator.sections>1</cim:ShuntCompensator.sections>
+  </cim:LinearShuntCompensator>
+  <cim:Terminal rdf:about="#_2fb56cdc-0fff-5bc9-9fdc-6b4367f3b2d5">
+    <cim:ACDCTerminal.connected>true</cim:ACDCTerminal.connected>
+  </cim:Terminal>
+  <cim:EnergyConsumer rdf:about="#_7e7643f1-4bfb-5cea-8641-2873fbb2c170">
+    <cim:Equipment.inService>true</cim:Equipment.inService>
+    <cim:EnergyConsumer.p>47.8</cim:EnergyConsumer.p>
+    <cim:EnergyConsumer.q>0</cim:EnergyConsumer.q>
+  </cim:EnergyConsumer>
+  <cim:Terminal rdf:about="#_cbb0cc1b-bffc-54ac-83ca-3a87f6b6bfc3">
+    <cim:ACDCTerminal.connected>true</cim:ACDCTerminal.connected>
+  </cim:Terminal>
+  <cim:EnergyConsumer rdf:about="#_d311c79d-8a50-59f4-9e91-1e8e84a2654b">
+    <cim:Equipment.inService>true</cim:Equipment.inService>
+    <cim:EnergyConsumer.p>11.2</cim:EnergyConsumer.p>
+    <cim:EnergyConsumer.q>7.5</cim:EnergyConsumer.q>
+  </cim:EnergyConsumer>
+  <cim:Terminal rdf:about="#_8463579a-c4d3-58bb-839e-50c144898845">
+    <cim:ACDCTerminal.connected>true</cim:ACDCTerminal.connected>
+  </cim:Terminal>
+  <cim:EnergyConsumer rdf:about="#_748d3604-8a6d-5fc8-a7d2-a0c2be962c6f">
+    <cim:Equipment.inService>true</cim:Equipment.inService>
+    <cim:EnergyConsumer.p>7.6</cim:EnergyConsumer.p>
+    <cim:EnergyConsumer.q>1.6</cim:EnergyConsumer.q>
+  </cim:EnergyConsumer>
+  <cim:Terminal rdf:about="#_e13fdff2-9820-5f99-b3eb-8b9ff5a8d1ad">
+    <cim:ACDCTerminal.connected>true</cim:ACDCTerminal.connected>
+  </cim:Terminal>
+  <cim:Terminal rdf:about="#_30eaea3e-d79f-5353-932b-a04aef288007">
+    <cim:ACDCTerminal.connected>true</cim:ACDCTerminal.connected>
+  </cim:Terminal>
+  <cim:PowerTransformer rdf:about="#_5363f461-17b9-587b-8159-9718eda48886">
+    <cim:Equipment.inService>true</cim:Equipment.inService>
+  </cim:PowerTransformer>
+  <cim:ThermalGeneratingUnit rdf:about="#_27ecf006-1cf4-5aa8-8aa6-bdb6f47a5c8d">
+    <cim:Equipment.inService>true</cim:Equipment.inService>
+    <cim:GeneratingUnit.normalPF>1</cim:GeneratingUnit.normalPF>
+  </cim:ThermalGeneratingUnit>
+  <cim:Terminal rdf:about="#_1a03f0a9-4715-57d3-8b27-48acdaf94ba4">
+    <cim:ACDCTerminal.connected>true</cim:ACDCTerminal.connected>
+  </cim:Terminal>
+  <cim:RegulatingControl rdf:about="#_290c7d0d-6c17-544d-bb42-02fb81310c2f">
+    <cim:RegulatingControl.discrete>false</cim:RegulatingControl.discrete>
+    <cim:RegulatingControl.enabled>true</cim:RegulatingControl.enabled>
+    <cim:RegulatingControl.targetValue>25.4127717842</cim:RegulatingControl.targetValue>
+    <cim:RegulatingControl.targetValueUnitMultiplier rdf:resource="http://iec.ch/TC57/CIM100#UnitMultiplier.k"/>
+  </cim:RegulatingControl>
+  <cim:SynchronousMachine rdf:about="#_f2273867-6df8-58d6-ae08-fba249101c47">
+    <cim:Equipment.inService>true</cim:Equipment.inService>
+    <cim:RegulatingCondEq.controlEnabled>true</cim:RegulatingCondEq.controlEnabled>
+    <cim:RotatingMachine.p>-232.3463</cim:RotatingMachine.p>
+    <cim:RotatingMachine.q>0</cim:RotatingMachine.q>
+    <cim:SynchronousMachine.operatingMode rdf:resource="http://iec.ch/TC57/CIM100#SynchronousMachineOperatingMode.generator"/>
+    <cim:SynchronousMachine.referencePriority>1</cim:SynchronousMachine.referencePriority>
+  </cim:SynchronousMachine>
+  <cim:Terminal rdf:about="#_160a87e7-105e-514f-ab69-5c0321e11ac3">
+    <cim:ACDCTerminal.connected>true</cim:ACDCTerminal.connected>
+  </cim:Terminal>
+  <cim:Terminal rdf:about="#_574a81ea-9cfe-5432-b2f0-5552b79c7dab">
+    <cim:ACDCTerminal.connected>true</cim:ACDCTerminal.connected>
+  </cim:Terminal>
+  <cim:PowerTransformer rdf:about="#_7fc83311-bde0-5ef8-aed9-78a7c9f0ed60">
+    <cim:Equipment.inService>true</cim:Equipment.inService>
+  </cim:PowerTransformer>
+  <cim:ThermalGeneratingUnit rdf:about="#_9908d9ed-c45c-53b5-be44-289c4beb4e39">
+    <cim:Equipment.inService>true</cim:Equipment.inService>
+    <cim:GeneratingUnit.normalPF>0</cim:GeneratingUnit.normalPF>
+  </cim:ThermalGeneratingUnit>
+  <cim:Terminal rdf:about="#_69642a83-1a3c-5c5e-8127-4b422aa7cd51">
+    <cim:ACDCTerminal.connected>true</cim:ACDCTerminal.connected>
+  </cim:Terminal>
+  <cim:RegulatingControl rdf:about="#_d659fe27-3217-5d97-80ad-b28d8a54f8a4">
+    <cim:RegulatingControl.discrete>false</cim:RegulatingControl.discrete>
+    <cim:RegulatingControl.enabled>true</cim:RegulatingControl.enabled>
+    <cim:RegulatingControl.targetValue>25.1711898681</cim:RegulatingControl.targetValue>
+    <cim:RegulatingControl.targetValueUnitMultiplier rdf:resource="http://iec.ch/TC57/CIM100#UnitMultiplier.k"/>
+  </cim:RegulatingControl>
+  <cim:SynchronousMachine rdf:about="#_85b590c0-15f4-5739-9e0c-1526c18cae2b">
+    <cim:Equipment.inService>true</cim:Equipment.inService>
+    <cim:RegulatingCondEq.controlEnabled>true</cim:RegulatingCondEq.controlEnabled>
+    <cim:RotatingMachine.p>-40</cim:RotatingMachine.p>
+    <cim:RotatingMachine.q>0</cim:RotatingMachine.q>
+    <cim:SynchronousMachine.operatingMode rdf:resource="http://iec.ch/TC57/CIM100#SynchronousMachineOperatingMode.generator"/>
+    <cim:SynchronousMachine.referencePriority>0</cim:SynchronousMachine.referencePriority>
+  </cim:SynchronousMachine>
+  <cim:Terminal rdf:about="#_586e9e9c-9a4a-5e92-9043-8e8a14dde396">
+    <cim:ACDCTerminal.connected>true</cim:ACDCTerminal.connected>
+  </cim:Terminal>
+  <cim:Terminal rdf:about="#_0bf534d6-fe1c-534f-a7e1-dd9c99a21b2b">
+    <cim:ACDCTerminal.connected>true</cim:ACDCTerminal.connected>
+  </cim:Terminal>
+  <cim:PowerTransformer rdf:about="#_677f239c-3c2d-5c9d-850b-0f0851b8a460">
+    <cim:Equipment.inService>true</cim:Equipment.inService>
+  </cim:PowerTransformer>
+  <cim:ThermalGeneratingUnit rdf:about="#_4055a59f-a985-56af-8ff5-62364dd5da7b">
+    <cim:Equipment.inService>true</cim:Equipment.inService>
+    <cim:GeneratingUnit.normalPF>0</cim:GeneratingUnit.normalPF>
+  </cim:ThermalGeneratingUnit>
+  <cim:Terminal rdf:about="#_1dd17be7-6274-55df-9c78-cb7bbe744ce5">
+    <cim:ACDCTerminal.connected>true</cim:ACDCTerminal.connected>
+  </cim:Terminal>
+  <cim:RegulatingControl rdf:about="#_38ebdf27-7f24-5e39-916d-b7180c1b9165">
+    <cim:RegulatingControl.discrete>false</cim:RegulatingControl.discrete>
+    <cim:RegulatingControl.enabled>true</cim:RegulatingControl.enabled>
+    <cim:RegulatingControl.targetValue>20.2300870087</cim:RegulatingControl.targetValue>
+    <cim:RegulatingControl.targetValueUnitMultiplier rdf:resource="http://iec.ch/TC57/CIM100#UnitMultiplier.k"/>
+  </cim:RegulatingControl>
+  <cim:SynchronousMachine rdf:about="#_399bf6a7-009a-5529-a232-d8c147f1a3cb">
+    <cim:Equipment.inService>true</cim:Equipment.inService>
+    <cim:RegulatingCondEq.controlEnabled>true</cim:RegulatingCondEq.controlEnabled>
+    <cim:RotatingMachine.p>-0</cim:RotatingMachine.p>
+    <cim:RotatingMachine.q>0</cim:RotatingMachine.q>
+    <cim:SynchronousMachine.operatingMode rdf:resource="http://iec.ch/TC57/CIM100#SynchronousMachineOperatingMode.generator"/>
+    <cim:SynchronousMachine.referencePriority>0</cim:SynchronousMachine.referencePriority>
+  </cim:SynchronousMachine>
+  <cim:ThermalGeneratingUnit rdf:about="#_aa352b64-fc42-5b53-ab91-ddab0279d623">
+    <cim:Equipment.inService>true</cim:Equipment.inService>
+    <cim:GeneratingUnit.normalPF>0</cim:GeneratingUnit.normalPF>
+  </cim:ThermalGeneratingUnit>
+  <cim:Terminal rdf:about="#_38968021-ff6d-58a8-8747-4f82101d5920">
+    <cim:ACDCTerminal.connected>true</cim:ACDCTerminal.connected>
+  </cim:Terminal>
+  <cim:RegulatingControl rdf:about="#_9cd438a0-6756-5ab4-97f1-8b54c66e5694">
+    <cim:RegulatingControl.discrete>false</cim:RegulatingControl.discrete>
+    <cim:RegulatingControl.enabled>true</cim:RegulatingControl.enabled>
+    <cim:RegulatingControl.targetValue>14.77</cim:RegulatingControl.targetValue>
+    <cim:RegulatingControl.targetValueUnitMultiplier rdf:resource="http://iec.ch/TC57/CIM100#UnitMultiplier.k"/>
+  </cim:RegulatingControl>
+  <cim:SynchronousMachine rdf:about="#_52498aa8-a7e2-52d5-8faa-1c2188429b28">
+    <cim:Equipment.inService>true</cim:Equipment.inService>
+    <cim:RegulatingCondEq.controlEnabled>true</cim:RegulatingCondEq.controlEnabled>
+    <cim:RotatingMachine.p>-0</cim:RotatingMachine.p>
+    <cim:RotatingMachine.q>0</cim:RotatingMachine.q>
+    <cim:SynchronousMachine.operatingMode rdf:resource="http://iec.ch/TC57/CIM100#SynchronousMachineOperatingMode.generator"/>
+    <cim:SynchronousMachine.referencePriority>0</cim:SynchronousMachine.referencePriority>
+  </cim:SynchronousMachine>
+  <cim:Terminal rdf:about="#_b96e1219-06e0-5f80-be14-fbf4da391e63">
+    <cim:ACDCTerminal.connected>true</cim:ACDCTerminal.connected>
+  </cim:Terminal>
+  <cim:Terminal rdf:about="#_8a8a2ac0-a263-5229-8135-36c1c5ca5858">
+    <cim:ACDCTerminal.connected>true</cim:ACDCTerminal.connected>
+  </cim:Terminal>
+  <cim:PowerTransformer rdf:about="#_fd6001d1-fb6e-50e8-9e71-d0e8b9fe4625">
+    <cim:Equipment.inService>true</cim:Equipment.inService>
+  </cim:PowerTransformer>
+  <cim:ThermalGeneratingUnit rdf:about="#_adf3c74d-cc6a-584a-b70d-44fd6ee569ce">
+    <cim:Equipment.inService>true</cim:Equipment.inService>
+    <cim:GeneratingUnit.normalPF>0</cim:GeneratingUnit.normalPF>
+  </cim:ThermalGeneratingUnit>
+  <cim:Terminal rdf:about="#_165b47fd-9254-525a-a1a1-d1804ecf4893">
+    <cim:ACDCTerminal.connected>true</cim:ACDCTerminal.connected>
+  </cim:Terminal>
+  <cim:RegulatingControl rdf:about="#_52812348-7aeb-5b2c-a70f-ad3ba5f49155">
+    <cim:RegulatingControl.discrete>false</cim:RegulatingControl.discrete>
+    <cim:RegulatingControl.enabled>true</cim:RegulatingControl.enabled>
+    <cim:RegulatingControl.targetValue>19.7337957724</cim:RegulatingControl.targetValue>
+    <cim:RegulatingControl.targetValueUnitMultiplier rdf:resource="http://iec.ch/TC57/CIM100#UnitMultiplier.k"/>
+  </cim:RegulatingControl>
+  <cim:SynchronousMachine rdf:about="#_806e9388-cae3-57ee-97ad-eefd89fdf07e">
+    <cim:Equipment.inService>true</cim:Equipment.inService>
+    <cim:RegulatingCondEq.controlEnabled>true</cim:RegulatingCondEq.controlEnabled>
+    <cim:RotatingMachine.p>-0</cim:RotatingMachine.p>
+    <cim:RotatingMachine.q>0</cim:RotatingMachine.q>
+    <cim:SynchronousMachine.operatingMode rdf:resource="http://iec.ch/TC57/CIM100#SynchronousMachineOperatingMode.generator"/>
+    <cim:SynchronousMachine.referencePriority>0</cim:SynchronousMachine.referencePriority>
+  </cim:SynchronousMachine>
+</rdf:RDF>

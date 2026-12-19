@@ -7,7 +7,7 @@
     <md:Model.version>1</md:Model.version>
     <md:Model.modelingAuthoritySet>https://github.com/m-mirz/gridoxide</md:Model.modelingAuthoritySet>
     <md:Model.profile>http://iec.ch/TC57/ns/CIM/Topology-EU/3.0</md:Model.profile>
-    <md:Model.DependentOn rdf:resource="urn:uuid:fb7f1eae-2250-59b9-8654-baceaba00a5a"/>
+    <md:Model.DependentOn rdf:resource="urn:uuid:6a26ddec-469c-5782-adb1-804b4352f07d"/>
   </md:FullModel>
   <cim:ConnectivityNode rdf:about="#_7d233595-d36e-5795-bcf1-f38cfdf9c1e6">
     <cim:ConnectivityNode.TopologicalNode rdf:resource="#_13d6f7ec-97a3-539e-92a2-f04877659485"/>
