@@ -208,6 +208,35 @@ Download a newer release archive from the URL pattern above, copy the same
 files from it, and update the release, commit, archive hash and the table's
 reference objectives (from that release's `BASELINE.md`).
 
+## `pglib-dispatched/`
+
+Derived, not downloaded: `pglib/`'s case19402_goc with an operating point,
+for power flow. A PGLib case is an OPF problem, not an operating point: its
+generators' PG is no dispatch (115.4 GW against 158.1 GW of load, a gap a
+power flow would put on the slack) and every VG is 1.0.
+`scripts/pglib_dispatch.py` writes a copy of the case with PG, QG and VG of
+every online generator and VM, VA of every bus taken from a solution of the
+case's own AC-OPF, and changes nothing else (topology, loads, shunts, limits
+and costs are byte-identical; the file's header says so and names the
+solver). A power flow on the copy has the OPF's voltages as its solution.
+
+| File | Buses | Dispatch from | Objective vs PGLib's reference |
+|---|---|---|---|
+| `pglib_opf_case19402_goc.m` | 19,402 | PowerModels.jl 0.21.6, Ipopt 3.14.19 (MUMPS) | +7.8e-6 |
+
+The solution is grid-bench's (commit `e88b746`, its solution dumps), graded
+feasible by its OPF oracle. The reference objective is rounded to five
+digits, so the gap is within its rounding.
+
+MATPOWER 8.1's Newton-Raphson solves it from a flat start (VM 1, VA 0, PV
+buses at VG) in 6 iterations, to the OPF's voltages within 1e-11 p.u. Of the
+other large PGLib cases, only case10480_goc does so too, and it is close in
+size to case9241_pegase; case10000_goc, case24464_goc, case30000_goc and
+case13659_pegase do not converge from a flat start.
+
+Licensing as `pglib/` (CC BY 4.0, headers kept). To regenerate, run the
+script on the `pglib/` file with a solution dump, as its docstring shows.
+
 ## `powsybl-open-rao/`
 
 Test resources from powsybl-open-rao, the open-source remedial action
