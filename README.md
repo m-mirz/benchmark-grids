@@ -16,11 +16,13 @@ its licensing.
 - `generated/` — 4 synthetic radial MV/LV distribution grids (1,004 to 29,840
   buses) in MATPOWER format, from power-grid-model's grid generator;
   regenerate with `scripts/generate_distribution.py`.
-- `pglib/` — 21 AC optimal-power-flow cases from
+- `pglib/` — 22 AC optimal-power-flow cases from
   [PGLib-OPF](https://github.com/power-grid-lib/pglib-opf) v23.07 (3 to
-  30,000 buses; typical, congested and small angle-difference variants),
+  78,484 buses; typical, congested and small angle-difference variants),
   with the release's reference objectives (`BASELINE.md`), used by
   grid-bench's OPF benchmark and gridoxide's OPF tests.
+- `pglib-dispatched/` — `pglib/`'s case19402_goc at an AC-OPF optimum, for
+  power flow; written by `scripts/pglib_dispatch.py`.
 - `powsybl-open-rao/` — [OpenRAO](https://github.com/powsybl/powsybl-open-rao)'s
   Cucumber suite with every network, CRAC and parameter file it names, plus
   UCTE, IIDM and CRAC files from its unit tests (MPL-2.0), used by
@@ -36,4 +38,5 @@ its licensing.
 - `cgmes-dynamics/` — two of the Dynawo cases as CGMES with a DY profile, the
   machines' dynamic data: Kundur's Example 13.2 and IEEE 14 (MPL-2.0), used by
   gridoxide's CGMES dynamics tests.
-- `scripts/` — the generators, the exporter and its check, the code evaluator.
+- `scripts/` — the generators, the exporter and its check, the code evaluator,
+  the PGLib dispatcher.
