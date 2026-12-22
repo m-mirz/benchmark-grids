@@ -146,7 +146,7 @@ power flow and a harder one than a lightly loaded feeder.
 
 ## `pglib/`
 
-Twenty-one AC optimal-power-flow cases from PGLib-OPF, the IEEE PES task
+Twenty-two AC optimal-power-flow cases from PGLib-OPF, the IEEE PES task
 force's OPF benchmark library, used by grid-bench's OPF benchmark and by
 gridoxide's OPF tests. Copied
 unmodified (byte-identical to the release), in the release's own layout:
@@ -178,6 +178,7 @@ angle-difference (`sad/`) variants below.
 | `pglib_opf_case19402_goc.m` | 19,402 | 971 | 34,704 | 1.9778e+06 |
 | `pglib_opf_case24464_goc.m` | 24,464 | 1,591 | 37,816 | 2.6295e+06 |
 | `pglib_opf_case30000_goc.m` | 30,000 | 3,526 | 35,393 | 1.1423e+06 |
+| `pglib_opf_case78484_epigrids.m` | 78,484 | 6,873 | 126,146 | 1.5316e+07 |
 | `api/pglib_opf_case14_ieee__api.m` | 14 | 5 | 20 | 5.9994e+03 |
 | `api/pglib_opf_case118_ieee__api.m` | 118 | 54 | 186 | 2.4961e+05 |
 | `api/pglib_opf_case300_ieee__api.m` | 300 | 69 | 411 | 6.8604e+05 |
