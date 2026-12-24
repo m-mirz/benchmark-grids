@@ -337,6 +337,43 @@ stating a licence of their own.
 
 Copy the same paths from a newer commit and update the commit and date above.
 
+## `entsoe-cgmes-2.4.15/`
+
+Test configurations of ENTSO-E's CGMES conformity assessment, in CGMES 2.4.15,
+for cimoxide's converter to CGMES 3.0. Copied unmodified (byte-identical to the
+commit below) from powsybl-core, under their upstream names. Each directory is
+a complete model set, so the boundary files are there twice.
+
+- **Source**: ENTSO-E
+- **Upstream**: https://github.com/powsybl/powsybl-core
+- **Commit**: `c2a3c5e0ca8624cef9b7bd8bd0bfdf0356411397` on `main`
+  (2026-12-10). Not a release.
+- **Upstream path**:
+  `cgmes/cgmes-conformity/src/main/resources/conformity/cas-1.1.3-data-4.0.3/`
+
+| Directory | Below the upstream path, each `CGMES_v2.4.15_…` | What it is here for |
+|---|---|---|
+| `microgrid-bc/` | `MicroGrid/BaseCase/`: `…BC_Assembled_v2`, `…BD_v2` | two areas and their boundary, no connectivity nodes |
+| `microgrid-t4/` | `MicroGrid/Type4_T4/`: `…T4_BE_BB_Complete_v2`, `…BD_v2` | the Belgian area with phase shifters of several kinds and an SVC; the only one with DL, GL and DY files |
+| `minigrid/` | `MiniGrid/NodeBreaker/`: `…BaseCase_Complete_v3`, `…Boundary_v3` | nodes and switches, short-circuit data, a transformer with its impedance at end 2 |
+
+Left out of the other sets are their DL, GL and DY files, and MiniGrid's
+bus-branch variant. SmallGrid is not here: it is 4.7 MB a variant, and all it
+has beyond these sets is HVDC links in one of them. ENTSO-E's CGMES 3.0 versions of
+these grids are in its CGMES-Test-Configurations; the data differs in places,
+not only the format.
+
+### Licensing
+
+The models are owned by ENTSO-E, as each file's `Model.description` says:
+provided "as it is", without liability, and any use must include a reference to
+ENTSO-E. powsybl-core redistributes them under the Mozilla Public License 2.0
+(`entsoe-cgmes-2.4.15/LICENSE`, its `LICENSE.txt`).
+
+### Updating
+
+Copy the same paths from a newer commit and update the commit and date above.
+
 ## `dynawo/`
 
 Cases from Dynawo, RTE's open-source time-domain simulator, each
