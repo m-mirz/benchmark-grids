@@ -282,9 +282,9 @@ archive hash above. Regenerate `converted/` if the UCTE sources changed.
 
 ## `powsybl-psse/`
 
-PSS/E `.raw` files from powsybl-core's test resources, for cimoxide's PSS/E
-importer. Copied unmodified (byte-identical to the commit below), under their
-upstream names.
+PSS/E `.raw` and `.rawx` files from powsybl-core's test resources, for
+cimoxide's PSS/E importer. Copied unmodified (byte-identical to the commit
+below), under their upstream names.
 
 - **Upstream**: https://github.com/powsybl/powsybl-core
 - **Commit**: `c2a3c5e0ca8624cef9b7bd8bd0bfdf0356411397` on `main`
@@ -296,7 +296,8 @@ upstream names.
 | `illinois/` | `psse/psse-model-test/src/main/resources/illinois/`, three of its files and the `README.md` of `synthetic/` |
 
 An `.xiidm` is the network powsybl's importer makes of the `.raw` of the same
-name, as powsybl's own tests expect it.
+name, as powsybl's own tests expect it. A `.rawx` next to a `.raw` of the same
+name is the same case as JSON, so that the two can be compared.
 
 The files under `illinois/` come from the Illinois Center for a Smarter
 Electric Grid's public power flow cases
@@ -309,7 +310,7 @@ the load buses, from a one-off script that is not kept here.
 | File | Version | Buses | What it is here for | Mismatch, MVA |
 |---|---|---|---|---|
 | `IEEE_30_bus.raw` | 32 | 30 | version 32 | 0.03 |
-| `illinois/literature-based/IEEE 39 bus.RAW` | 33 | 39 | machines with a step-up transformer of their own | 0.2 |
+| `illinois/literature-based/IEEE 39 bus.RAW` | 33 | 39 | values separated by blanks where a comma is missing, in the machines' records | 0.2 |
 | `illinois/literature-based/IEEE300Bus.raw` | 33 | 300 | tap control of every kind, a DC link; `case300` in `matpower/` | 18, its DC link not counted |
 | `illinois/synthetic/Illinois200.RAW` | 33 | 200 | the closest to its stored state; `case_illinois200` in `matpower/` | 0.003 |
 | `IEEE_14_bus_completed_rev35.raw` | 35 | 14 | records in nearly every section | 0.01, its DC links and FACTS not counted |

@@ -27,10 +27,10 @@ its licensing.
   Cucumber suite with every network, CRAC and parameter file it names, plus
   UCTE, IIDM and CRAC files from its unit tests (MPL-2.0), used by
   gridoxide's importer and remedial action optimization tests.
-- `powsybl-psse/` — 11 PSS/E files of versions 32, 33 and 35 (5 to 300 buses)
-  from [powsybl-core](https://github.com/powsybl/powsybl-core)'s tests, six
-  with the network powsybl reads from them (MPL-2.0), for cimoxide's PSS/E
-  importer.
+- `powsybl-psse/` — 14 PSS/E files of versions 32, 33 and 35 (5 to 300 buses)
+  from [powsybl-core](https://github.com/powsybl/powsybl-core)'s tests, three
+  of them another one's case as JSON (`.rawx`), and six with the network
+  powsybl reads from them (MPL-2.0), for cimoxide's PSS/E importer.
 - `dynawo/` — cases from [Dynawo](https://github.com/dynawo/dynawo)
   (Kundur Example 13.2, WSCC 9, IEEE 14, 30, 57 and 118) with Dynawo's own reference
   curves (MPL-2.0), used by gridoxide's Dynawo reader and RMS dynamics
